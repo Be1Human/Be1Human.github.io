@@ -30,6 +30,7 @@ const directoryStyleVersion = await assetVersion('assets/learn-directory.css');
 const directoryScriptVersion = await assetVersion('assets/learn-directory.js');
 const readingStyleVersion = await assetVersion('assets/reading.css');
 const readingScriptVersion = await assetVersion('assets/reading.js');
+const katexStyleVersion = await assetVersion('assets/katex/katex.min.css');
 const workflowStyle = 'assets/project-workflow.css';
 const workflowStyleVersion = await assetVersion(workflowStyle);
 const attentionScriptVersion = await assetVersion('assets/attention.js');
@@ -115,7 +116,8 @@ function render(path, title, description, active, content, ogtype = 'website', e
   const nav = renderSiteNavigation({base, active});
   let html = template;
   const learningModule = learningModules[path];
-  const extraHead = active === 'learning' ? `<link rel="stylesheet" href="${base}assets/learn.css?v=${learnStyleVersion}"><script src="${base}assets/learn.js?v=${learnScriptVersion}" defer></script>${path==='learn.html'?`<link rel="stylesheet" href="assets/learn-directory.css?v=${directoryStyleVersion}"><script src="assets/learn-directory.js?v=${directoryScriptVersion}" defer></script>`:''}${learningModule?`<script type="module" src="${base}assets/${learningModule[0]}?v=${learningModule[1]}"></script>`:''}` : '';
+  const katexHead = content.includes('class="katex"') ? `<link rel="stylesheet" href="${base}assets/katex/katex.min.css?v=${katexStyleVersion}">` : '';
+  const extraHead = katexHead + (active === 'learning' ? `<link rel="stylesheet" href="${base}assets/learn.css?v=${learnStyleVersion}"><script src="${base}assets/learn.js?v=${learnScriptVersion}" defer></script>${path==='learn.html'?`<link rel="stylesheet" href="assets/learn-directory.css?v=${directoryStyleVersion}"><script src="assets/learn-directory.js?v=${directoryScriptVersion}" defer></script>`:''}${learningModule?`<script type="module" src="${base}assets/${learningModule[0]}?v=${learningModule[1]}"></script>`:''}` : '');
   const brandedTitle = title.replaceAll('CLOUD BOY · 云上男孩', '克劳德梦见电子羊').replaceAll('— CLOUD BOY', '— 克劳德梦见电子羊');
   const variables = {TITLE: e(brandedTitle), DESCRIPTION: e(description), CANONICAL: origin + (path === 'index.html' ? '' : path), OGTYPE: ogtype, BASE: base, PAGE: path==='learn.html'?'learning-directory':active, STYLE_VERSION: styleVersion, SCRIPT_VERSION: scriptVersion, READING_STYLE_VERSION:readingStyleVersion, READING_SCRIPT_VERSION:readingScriptVersion, NAV: nav, CONTENT: content, EXTRA_HEAD: extraHead + extraPageHead};
   for (const [key, value] of Object.entries(variables)) html = html.replaceAll(`{{${key}}}`, value);

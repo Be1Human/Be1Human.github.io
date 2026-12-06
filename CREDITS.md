@@ -31,6 +31,7 @@
 - 论文与作者原图、改绘和原创案例图逐张登记于 `assets/learning/sources-core.json`、`sources-frontier.json`、`sources-evaluation.json`。ReAct 作者原图未改；Snell 等论文曲线保留原始 SVG 与 CC BY 4.0 归属说明。
 - `notes-decision.svg`、`notes-inventory.svg`、`notes-reading-map.svg` 为本站原创教学图；数值和轨迹在图说中标明用途。项目已有截图沿用原来源，其中 MineClaw 截图为待连接界面。
 - 代码高亮使用 PrismJS 1.30.0 的官方核心与语言语法，MIT；源码与许可证位于 `scripts/vendor/prism.cjs` 和 `prism-LICENSE.txt`，只在构建阶段运行。
+- 数学公式排版使用 KaTeX 0.19.1，MIT；构建脚本位于 `scripts/vendor/katex.mjs`（许可证见 `scripts/vendor/katex-LICENSE.txt`），样式与本地 WOFF2 数学字体位于 `assets/katex/`，在构建阶段预渲染为静态 HTML 与 MathML，不依赖外部 CDN 或运行时公式脚本。
 - 文字编辑参考 [Humanizer](https://github.com/blader/humanizer/blob/main/SKILL.md) 与 [technical-writing](https://github.com/ericrisco/rsc-harness/blob/main/skills/technical-writing/SKILL.md) 的去套话、具体案例和技术表达规则。未复制其示例为项目实现事实。
 
 ## Softmax 与 Attention（2026-11）

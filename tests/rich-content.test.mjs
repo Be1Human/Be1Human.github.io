@@ -30,3 +30,15 @@ test('numeric HTML entities in authored code become copyable source, decoded onc
  assert.ok(code.includes('&amp;lt;literal&amp;gt;'));
  assert.ok(!code.includes('&amp;#x27;'));
 });
+
+test('LaTeX formulas render at build time with KaTeX HTML and MathML',()=>{
+ const block=renderRichContent('<div class="math-block" data-label="PPO 截断目标">\\mathcal{L}_{\\text{PPO}}(\\theta) = -\\mathbb{E}\\bigl[\\min(r A, \\operatorname{clip}(r, 1-\\epsilon, 1+\\epsilon) A)\\bigr]</div>');
+ assert.ok(block.includes('class="math-display"'));
+ assert.ok(block.includes('class="math-label">PPO 截断目标</p>'));
+ assert.ok(block.includes('class="katex-display"'));
+ assert.ok(block.includes('<math xmlns="http://www.w3.org/1998/Math/MathML"'));
+ const inline=renderRichContent('<p>比率 <span class="math-inline">r(\\theta) = \\frac{p_\\theta(x)}{q(x)}</span> 满足 <span class="math-inline">r &gt; 0</span>。</p>');
+ assert.ok(inline.includes('class="math-inline"><span class="katex">'));
+ assert.ok(inline.includes('<mo>&gt;</mo>'));
+ assert.ok(!inline.includes('&amp;gt;'));
+});
