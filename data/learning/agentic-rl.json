@@ -181,10 +181,10 @@
     "id": "grpo-practice-and-roadmap",
     "title": "GRPO 训练实战、实验分析与 Agentic RL 进阶路线",
     "eyebrow": "AGENTIC RL LAB · TASK 03 & ROADMAP",
-    "summary": "从低成本烟雾测试到 10 步对比实验，学会解读 SwanLab 训练指标、排查常见异常，并串联 GRPO、DAPO、GSPO、OPD 与多轮工具交互的完整学习路线。",
+    "summary": "记录在 GSM8K 上完成 10 步异步 GRPO 实测的完整配置、逐轮指标与 SwanLab 曲线分析，学会诊断退化组与截断问题，并串联 DAPO、GSPO、OPD 与多轮工具交互路线。",
     "category": "Agentic RL 专题",
     "level": "实践",
-    "minutes": 16,
+    "minutes": 18,
     "updated": "2026-12-06",
     "sections": [
       {
@@ -198,6 +198,11 @@
         "body": "<p>当前 GRPO 示例没有独立的 <code>eval.py</code>，实验分析主要依靠终端日志和 SwanLab 面板里的五项核心指标。看曲线时不要孤立盯着单一条线，而要组合诊断：<a href=\"#ref-grpo-run\">[1]</a></p><table><thead><tr><th scope=\"col\">指标</th><th scope=\"col\">含义</th><th scope=\"col\">正常趋势与异常排查思路</th></tr></thead><tbody><tr><td><code>reward</code></td><td>当前 batch 的平均正确率（0 到 1）</td><td>整体震荡抬升为健康；若连续多步恒为 0，优先检查模型是否未按 <code>\\boxed{}</code> 格式输出，或 <code>max-tokens</code> 过短导致还没写完答案就被截断</td></tr><tr><td><code>frac_degenerate</code></td><td>组内全对或全错而被跳过的题目比例</td><td>过低或适中说明题目难度匹配当前模型；接近 1.0 说明有效梯度极少，可适当增大 <code>group-size</code> 或换难度更合适的数据</td></tr><tr><td><code>rollout/avg_gen_len</code></td><td>平均生成 token 数</td><td>若紧贴 <code>max-tokens</code> 上限，说明大量回答被硬截断，应放宽长度预算或检查模型是否陷入复读循环</td></tr><tr><td><code>train_tokens</code></td><td>本步真正参与梯度更新的 completion token 总数</td><td>若某步为 0，说明整个 batch 全部退化，该步自动跳过优化器更新</td></tr><tr><td><code>loss_mean</code></td><td>当前步平均 RL 损失</td><td>仅反映当步代理目标值（可为负），不能像 SFT 那样要求单调趋近于 0；在 CISPO 下需配合 <code>cispo/clip_fraction</code> 一起看更新是否过猛</td></tr></tbody></table><p>做实验分析报告时，最经典的对照实验是在相同基座模型、<code>--seed 42</code> 和相同采样预算下，仅切换 <code>--loss-fn importance_sampling</code>、<code>--loss-fn ppo</code> 与 <code>--loss-fn cispo</code>，比较三者在 reward 上升斜率、输出长度变化和训练稳定性上的差别。</p>"
       },
       {
+        "id": "real-experiment-log",
+        "title": "本次实测记录：GSM8K 10 步异步 GRPO 实验分析",
+        "body": "<p>下面记录一次在本地 Windows 环境驱动 PyTRIO 云端 GPU 跑通的真实 10 步 GRPO 实验。首次烟雾测试时，本地自动拉取了 7,473 条 <code>openai/gsm8k</code> 训练样本，但在创建云端训练任务时遇到 <code>409 billing_insufficient_balance</code> 提示；在 PyTRIO 控制台补充额度后，使用并发采样脚本 <code>02-demo-async.py</code> 一次跑通，总耗时 <strong>379.42 秒</strong>，共向 SwanLab 上报 326 条运行记录。<a href=\"#ref-swanlab-run\">[5]</a></p><pre><code class=\"language-bash\">uv run python experiments/grpo/02-demo-async.py --steps 10 --batch-size 4 --group-size 8 --max-tokens 512 --loss-fn importance_sampling --swanlab-mode online</code></pre><table><caption>Qwen/Qwen3.5-4B（LoRA rank=32）10 步异步 GRPO 实测指标</caption><thead><tr><th scope=\"col\">Step</th><th scope=\"col\">reward</th><th scope=\"col\">degenerate</th><th scope=\"col\">有效 datums</th><th scope=\"col\">train_tokens</th><th scope=\"col\">avg_gen_len</th><th scope=\"col\">loss_mean</th></tr></thead><tbody><tr><td>0</td><td>1.000</td><td>100%</td><td>0</td><td>0</td><td>199.8</td><td>n/a（全退化跳过）</td></tr><tr><td>1</td><td>0.938</td><td>75%</td><td>8</td><td>1,992</td><td>215.8</td><td>0.0572</td></tr><tr><td>2</td><td>0.875</td><td>25%</td><td>24</td><td>8,905</td><td>379.0</td><td>0.0420</td></tr><tr><td>3</td><td>0.719</td><td>75%</td><td>8</td><td>1,732</td><td>279.6</td><td>0.0598</td></tr><tr><td>4</td><td>0.969</td><td>75%</td><td>8</td><td>3,891</td><td>362.5</td><td>0.0047</td></tr><tr><td>5</td><td>0.875</td><td>50%</td><td>16</td><td>5,492</td><td>283.0</td><td>0.0523</td></tr><tr><td>6</td><td>0.938</td><td>50%</td><td>16</td><td>4,796</td><td>289.0</td><td>0.0523</td></tr><tr><td>7</td><td>0.875</td><td>50%</td><td>16</td><td>6,659</td><td>290.8</td><td>0.0396</td></tr><tr><td>8</td><td>0.938</td><td>75%</td><td>8</td><td>3,029</td><td>251.2</td><td>0.0530</td></tr><tr><td>9</td><td>0.938</td><td>75%</td><td>8</td><td>2,374</td><td>260.4</td><td>0.0551</td></tr><tr><td><strong>汇总 / 均值</strong></td><td><strong>0.907</strong></td><td><strong>65%</strong></td><td><strong>112 / 320（35%）</strong></td><td><strong>38,870</strong></td><td><strong>281.1</strong></td><td><strong>0.0462（有效步）</strong></td></tr></tbody></table><p>从这组真实实验数据里，可以提炼出三条非常直观的结论：</p><ol><li><strong>现场印证了 GRPO 的退化组瓶颈</strong>：Step 0 的 4 道题全部 8/8 答对（<code>reward = 1.000</code>），组内零方差导致 <code>degenerate = 100%</code>、<code>datums = 0</code>，优化器自动跳过该步。10 步平均退化率高达 <strong>65%</strong>——320 条采样回答中只有 112 条（35%）真正提供了策略梯度。因为 <code>Qwen/Qwen3.5-4B</code> 在 GSM8K 上的原始正确率已接近 91%，题目偏简单，这直接说明了后续 DAPO 引入 Dynamic Sampling（过滤退化组并补采）以及换用更难数据集的必要性。</li><li><strong>生成长度充裕，没有触发截断丢分</strong>：<code>avg_gen_len</code> 全程位于 <code>199.8 ～ 379.0</code> token（均值 <code>281.1</code>），距离 <code>--max-tokens 512</code> 截断线仍有余量，说明模型能够完整写完推导过程与 <code>\\boxed{}</code> 答案。</li><li><strong>更新过程数值稳定</strong>：在 <code>importance_sampling</code> 损失下，9 个有效步的 <code>loss_mean</code> 集中在 <code>0.0047 ～ 0.0598</code>，训练结束后顺利导出云端 LoRA sampler 权重（<code>trio://run_ru8nbxk9t5s5/sampler_weights/grpo-async-qwen35-4b-gsm8k-importance-sampling-steps10</code>）。下一步对照实验可保持同种子与同预算，仅切换 <code>--loss-fn ppo</code> 与 <code>--loss-fn cispo</code> 在同一 SwanLab 项目中叠加曲线。</li></ol>"
+      },
+      {
         "id": "grpo-dapo-gspo",
         "title": "从 GRPO 到 DAPO 与 GSPO：核心改进演进",
         "body": "<p>跑通 GRPO 后，立刻会遇到三个现实问题：退化组浪费算力、低概率探索 token 容易被对称 clip 锁死、长回复按 token 算比率容易失真。仓库紧接着用 DAPO 和 GSPO 展示了社区如何逐个击破这些问题：<a href=\"#ref-roadmap\">[2]</a><a href=\"#ref-dapo\">[3]</a><a href=\"#ref-gspo\">[4]</a></p><div class=\"math-block\" data-label=\"GSPO 序列级重要性比率 · Sequence Ratio\">\\begin{aligned}s_i(\\theta) &amp;= \\left(\\frac{\\pi_\\theta(y_i \\mid x)}{\\pi_{\\text{old}}(y_i \\mid x)}\\right)^{\\!\\frac{1}{|y_i|}} \\\\[6pt] &amp;= \\exp\\!\\left(\\frac{1}{|y_i|}\\sum_{t=1}^{|y_i|}\\log\\frac{\\pi_\\theta(y_{i,t}\\mid x, y_{i,&lt;t})}{\\pi_{\\text{old}}(y_{i,t}\\mid x, y_{i,&lt;t})}\\right)\\end{aligned}</div><table><thead><tr><th scope=\"col\">算法</th><th scope=\"col\">优化单位</th><th scope=\"col\">代表性改进</th><th scope=\"col\">实践时重点观察的权衡</th></tr></thead><tbody><tr><td><strong>GRPO</strong></td><td>Token 级比率</td><td>去掉 Critic，用组内平均分构造相对优势</td><td>基线简洁，但全对/全错的退化组不贡献梯度</td></tr><tr><td><strong>DAPO</strong></td><td>Token 级总均值</td><td>Clip-Higher 非对称裁剪（放宽上界鼓励探索）、Dynamic Sampling（过滤退化组并补采）、Token-level Loss、过长软惩罚</td><td>有效样本率提升，但被过滤掉的采样已经花掉了生成时间与额度</td></tr><tr><td><strong>GSPO</strong></td><td>Sequence 级比率</td><td>对整条回答的 token log-ratio 求均值再取指数，按序列统一裁剪</td><td>避免单 token 异常比率抖动，裁剪阈值不能直接照搬 token 级 PPO</td></tr></tbody></table>"
@@ -209,8 +214,8 @@
       },
       {
         "id": "reproducible-template",
-        "title": "一份可复查的实验记录模板",
-        "body": "<p>每次完成一轮训练或提交课程学习打卡时，建议固定留下下面这份最小实验卡，方便未来回看或与他人对齐结论：<a href=\"#ref-roadmap\">[2]</a></p><pre><code class=\"language-text\">实验目标：比较 GRPO 在 GSM8K 上不同 loss_fn 的 10 步训练表现\n基座模型：Qwen/Qwen3.5-4B（LoRA rank=32）\n数据与种子：openai/gsm8k train split，seed=42\n采样预算：steps=10，batch_size=4，group_size=8，max_tokens=512，temperature=1.0\n本次变动变量：--loss-fn = importance_sampling（对照组：ppo / cispo）\n核心观察：\n  1. reward 从起点 X 变化到 Y，frac_degenerate 均值为 Z\n  2. rollout/avg_gen_len 是否逼近 max_tokens 截断线\n  3. 最终 sampler 权重路径与 SwanLab 记录链接\n下一步假设：若退化率偏高，下一轮增大 group_size 或切换至 DAPO 动态采样</code></pre><p>每做完一章都反问自己四个问题：奖励从哪里来、哪些 token 参与了优化、本次实验只改了哪一个变量、结论是否经过同条件对照。坚持这套习惯，强化学习就不再是玄学调参，而是可验证的科学实验。</p>"
+        "title": "本次实验的可复查记录卡",
+        "body": "<p>每次完成一轮训练或提交课程学习打卡时，建议固定留下下面这份最小实验卡，方便未来回看或与他人对齐结论：<a href=\"#ref-roadmap\">[2]</a><a href=\"#ref-swanlab-run\">[5]</a></p><pre><code class=\"language-text\">实验目标：跑通 GRPO 在 GSM8K 上的 10 步异步训练并分析核心指标\n基座模型：Qwen/Qwen3.5-4B（LoRA rank=32）\n数据与种子：openai/gsm8k train split（7,473 条），seed=42\n采样预算：steps=10，batch_size=4，group_size=8，max_tokens=512，temperature=1.0（共 320 条 rollout）\n训练入口：experiments/grpo/02-demo-async.py（总耗时 379.42s）\n本次变量：--loss-fn = importance_sampling（后续对照组：ppo / cispo）\n核心实测：\n  1. 10 步平均 reward = 0.907（区间 0.719 ~ 1.000），平均退化率 frac_degenerate = 65%\n  2. Step 0 全对导致 100% 退化跳过；有效 datums 112 / 320（35%），累计 train_tokens = 38,870\n  3. avg_gen_len 均值 281.1（区间 199.8 ~ 379.0），未触达 512 截断上限\n  4. 有效步 loss_mean 均值 0.0462（区间 0.0047 ~ 0.0598）\n产物与记录：\n  - Sampler 权重：trio://run_ru8nbxk9t5s5/sampler_weights/grpo-async-qwen35-4b-gsm8k-importance-sampling-steps10\n  - SwanLab 链接：https://swanlab.cn/@Be1Human/agentic-rl-lab-grpo/runs/lxkb33f5\n下一步假设：在同参数下对比 ppo / cispo；若要降低 65% 退化率，可转向更难数学集或引入 DAPO 动态采样</code></pre><p>每做完一章都反问自己四个问题：奖励从哪里来、哪些 token 参与了优化、本次实验只改了哪一个变量、结论是否经过同条件对照。坚持这套习惯，强化学习就不再是玄学调参，而是可验证的科学实验。</p>"
       }
     ],
     "sources": [
@@ -237,6 +242,12 @@
         "title": "Zheng et al. · Group Sequence Policy Optimization (GSPO)",
         "url": "https://arxiv.org/abs/2507.18071",
         "note": "提出序列级长度归一化重要性比率与序列级裁剪。"
+      },
+      {
+        "id": "ref-swanlab-run",
+        "title": "本次实验 SwanLab 训练记录（lxkb33f5）",
+        "url": "https://swanlab.cn/@Be1Human/agentic-rl-lab-grpo/runs/lxkb33f5",
+        "note": "Qwen/Qwen3.5-4B 在 GSM8K 上的 10 步异步 GRPO 实测曲线与超参数记录。"
       }
     ]
   }
