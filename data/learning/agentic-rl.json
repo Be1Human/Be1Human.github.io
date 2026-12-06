@@ -1,0 +1,243 @@
+[
+  {
+    "id": "agentic-rl-setup",
+    "title": "Agentic RL 环境准备与基础概念",
+    "eyebrow": "AGENTIC RL LAB · TASK 01 · GETTING STARTED",
+    "summary": "梳理本地循环与云端训练的分工，完成 uv、Python 3.13、PyTRIO 与 SwanLab 配置，并用一张最小词汇表打通后续 GRPO、OPD 与多轮工具交互实验。",
+    "category": "Agentic RL 专题",
+    "level": "入门",
+    "minutes": 14,
+    "updated": "2026-12-06",
+    "sections": [
+      {
+        "id": "architecture-split",
+        "title": "为什么本地无 GPU 也能跑强化学习",
+        "body": "<p>传统大模型强化学习往往需要多卡节点，把推理采样引擎、分布式训练框架、权重同步和日志系统绑在同一台机器上，还没开始研究算法，光搭基础设施就要消耗大量精力。Datawhale 开源的 <strong>Agentic RL Lab</strong> 采用了“本地编排 + 远程算力”的轻量分工：你的电脑只负责读取数据集、构造 prompt、计算可验证奖励和驱动训练循环，真正耗显存的前向、反向、优化器更新与批量采样全部交给云端 PyTRIO 服务执行。<a href=\"#ref-lab\">[1]</a><a href=\"#ref-docs\">[2]</a></p><div class=\"learn-flow\"><div><strong>本地脚本</strong><span>读题、分词、打 reward、算 advantage</span></div><div><strong>PyTRIO 云端</strong><span>采样 rollout、前向反向、更新 LoRA 权重</span></div><div><strong>SwanLab</strong><span>记录 reward、loss、长度与退化率曲线</span></div><div><strong>可复查记录</strong><span>保存 sampler 权重与超参数对照表</span></div></div><table><thead><tr><th scope=\"col\">组件</th><th scope=\"col\">运行位置</th><th scope=\"col\">核心职责</th></tr></thead><tbody><tr><td>本仓库实验脚本</td><td>本地（普通笔记本即可）</td><td>数据集加载、chat template 分词、reward 判分、构造训练 Datum、控制训练步数</td></tr><tr><td>PyTRIO（<code>pytrio==0.2.11</code>）</td><td>云端 GPU</td><td>保存 sampler 权重、批量采样、执行内置或自定义 loss 的前向与反向、Adam 更新</td></tr><tr><td>SwanLab（<code>swanlab==0.10.4</code>）</td><td>云端 + 本地日志</td><td>实时记录 reward、loss_mean、输出长度与退化组比例，便于跨实验对比</td></tr></tbody></table><p>注意本地 <code>pyproject.toml</code> 明确指定了 <code>pytorch-cpu</code> 源，不需要安装 CUDA 版 PyTorch。原因很简单：调用 PyTRIO 内置的 <code>importance_sampling</code> 或 <code>ppo</code> 损失时，反向传播完全在云端完成；只有在 <code>forward_backward_custom</code> 模式下编写自定义 loss（例如 CISPO、DAPO、GSPO）时，才会在本地 CPU 上对云端返回的 logprob 张量做一次轻量级 autograd。<a href=\"#ref-docs\">[2]</a></p>"
+      },
+      {
+        "id": "env-and-auth",
+        "title": "安装依赖与登录 PyTRIO、SwanLab",
+        "body": "<p>整个实验仓库要求 <strong>Python 3.13 或以上</strong>，并统一使用 <code>uv</code> 锁定依赖版本。哪怕本机系统只有 Python 3.12，<code>uv sync</code> 也会自动下载对应的 CPython 3.13 并在仓库根目录创建隔离的 <code>.venv</code> 虚拟环境。<a href=\"#ref-docs\">[2]</a></p><pre><code class=\"language-bash\">git clone https://github.com/datawhalechina/agentic-rl-lab.git\ncd agentic-rl-lab\nuv sync\n\n# 验证核心依赖版本\nuv run python -c \"from importlib.metadata import version; print(version('pytrio'), version('swanlab'))\"\n\n# 交互式登录远程训练与实验记录服务\nuv run trio login\nuv run swanlab login\nuv run swanlab verify</code></pre><div class=\"learn-callout\"><strong>Windows 与 WSL2 平台边界</strong><p>GRPO、DAPO、GSPO、OPD、OPSD 等纯文本或数学推理章节可以直接在 Windows 原生 PowerShell 中运行。只有 ALFWorld、TEMPO、AgentOPSD 需要额外安装 <code>uv sync --extra alfworld</code>（依赖仅支持 macOS/Linux 的 <code>textworld</code>），以及 ReTool 本地沙箱和 Tournament-GRPO 文件锁依赖 POSIX 接口，这几章需要切到 WSL2 运行。<a href=\"#ref-docs\">[2]</a></p></div><p>登录 PyTRIO 后，本地凭据保存在用户目录的 <code>~/.pytrio</code> 中，切勿将 API Key 或 <code>.env</code> 文件提交进 Git 仓库。你可以用下面这条几乎不消耗额度的示例命令，确认云端连接和当前可用基座模型清单：<a href=\"#ref-pytrio\">[3]</a></p><pre><code class=\"language-bash\">uv run trio status\nuv run python -c \"import pytrio as trio; print(*trio.ServiceClient().get_supported_models(), sep='\\n')\"</code></pre><p>关于 SwanLab 的记录模式，官方支持 <code>online</code>（同步到云端面板，适合提交组队学习记录）、<code>local</code>（仅本地并用 <code>uv run swanlab watch</code> 查看）、<code>offline</code>（离线落盘后再补传）与 <code>disabled</code>（仅在冒烟验证脚本能否跑通时关闭日志）。<a href=\"#ref-swanlab\">[4]</a></p>"
+      },
+      {
+        "id": "glossary",
+        "title": "读懂后续代码的最小词汇表",
+        "body": "<p>在直接打开 GRPO 或 OPD 脚本之前，先把高频出现的 8 个概念放进同一个坐标系里理解，读代码时就能一眼看出每一行在服务哪一环：<a href=\"#ref-docs\">[2]</a></p><table><thead><tr><th scope=\"col\">概念</th><th scope=\"col\">通俗解释</th><th scope=\"col\">在代码里的对应位置</th></tr></thead><tbody><tr><td><strong>SFT 与 RL</strong></td><td>SFT 照着标准答案背诵（交叉熵）；RL 让模型自己作答，按结果好坏奖惩</td><td>SFT 只在部分章节做热启动，主线实验全部是 RL 或在线蒸馏</td></tr><tr><td><strong>Policy / Rollout / On-policy</strong></td><td>当前训练权重叫 policy；模型按 prompt 生成的一条完整回答叫 rollout；用当前最新权重采样再更新叫 on-policy</td><td>每个 step 先调用 <code>save_weights_and_get_sampling_client()</code> 再采样</td></tr><tr><td><strong>Verifiable Reward</strong></td><td>无需额外训练奖励模型，直接用规则、正则或单元测试给出客观 0/1 分数</td><td>GSM8K 中提取最后一个 <code>\\boxed{}</code> 与标准答案比对</td></tr><tr><td><strong>Group Advantage</strong></td><td>同一道题采样 <code>G</code> 条回答，每条分数减去组内均值，高于平均为正、低于平均为负</td><td><code>advantage = reward - mean_reward</code>，省去 PPO 的 Critic 模型</td></tr><tr><td><strong>Old Logprobs 与 Ratio</strong></td><td>采样时旧策略对每个生成 token 的对数概率，与当前新策略的对数概率之差取指数得到重要性比率</td><td><code>exp(target_logprobs - sampling_logprobs)</code>，控制更新幅度</td></tr><tr><td><strong>LoRA 适配器</strong></td><td>冻结基座模型，只训练低秩增量权重（示例默认 rank=32），大幅降低显存与存储开销</td><td><code>save_weights_for_sampler</code> 保存推理权重，地址形如 <code>trio://...</code></td></tr><tr><td><strong>OPD / OPSD</strong></td><td>在线策略蒸馏：仍由学生自己采样，但用教师模型逐 token 的 logprob 差异（reverse KL）当细粒度优势信号</td><td>General OPD、Medical OPD 与自蒸馏 OPSD 章节</td></tr><tr><td><strong>Observation Mask</strong></td><td>多轮工具交互中，搜索引擎或沙箱返回的文本进入上下文供模型阅读，但绝不能算进模型动作的 loss</td><td>构造 Datum 时将 prompt 与工具返回位置的 <code>advantages</code> 全部填 0</td></tr></tbody></table>"
+      },
+      {
+        "id": "learning-workflow",
+        "title": "课程学习节奏与实践自检清单",
+        "body": "<p>面对包含十余个算法章节的仓库，最容易陷入“从头通读文档却一行没跑”的疲劳期。更高效的实践节奏是按“<strong>看懂循环 → 跑通小实验 → 控制变量改一个超参 → 记录结论</strong>”推进：<a href=\"#ref-docs\">[2]</a></p><ol><li><strong>先搭台与校准词汇</strong>：完成本篇环境安装与登录，跑通 <code>trio status</code> 与 <code>swanlab verify</code>，确认网络与 Hugging Face / ModelScope 数据下载链路畅通。</li><li><strong>再吃透损失函数与 GRPO</strong>：顺序阅读 <a href=\"rl-loss-functions.html\">RL 损失函数直觉</a> 与 <a href=\"grpo-principles.html\">GRPO 原理与代码</a>，对照同步版脚本走通数据流。</li><li><strong>用低成本小实验验证直觉</strong>：按 <a href=\"grpo-practice-and-roadmap.html\">GRPO 实战与进阶路线</a> 先跑 1 步烟雾测试，再跑 10 步对比实验，每次只改一个变量（例如只切换 <code>--loss-fn</code>）。</li><li><strong>沉淀可复查的实验卡</strong>：无论做哪一章练习，固定记录基座模型、LoRA rank、数据划分、随机种子、采样预算（<code>steps × batch_size × group_size</code>）与 SwanLab 运行链接。</li></ol><p>完成这四步检查后，你的本地开发环境就已经具备复现整套 Agentic RL 实验的条件，下一篇我们直接拆解 RL 损失函数的核心直觉。</p>"
+      }
+    ],
+    "sources": [
+      {
+        "id": "ref-lab",
+        "title": "Datawhale · Agentic RL Lab GitHub 仓库",
+        "url": "https://github.com/datawhalechina/agentic-rl-lab",
+        "note": "官方实验代码库，包含 pyproject.toml、GRPO、DAPO、GSPO、OPD 及工具交互章节。"
+      },
+      {
+        "id": "ref-docs",
+        "title": "Agentic RL Lab · 环境配置与基础概念",
+        "url": "https://datawhalechina.github.io/agentic-rl-lab/experiments/getting-started/",
+        "note": "对应 Task 01 的官方文档，说明 uv 安装、PyTRIO/SwanLab 登录与核心术语。"
+      },
+      {
+        "id": "ref-pytrio",
+        "title": "PyTRIO 官方文档",
+        "url": "https://docs.pytrio.com/",
+        "note": "远程后训练与采样 API 文档，包含认证、模型列表与训练客户端说明。"
+      },
+      {
+        "id": "ref-swanlab",
+        "title": "SwanLab 实验跟踪平台",
+        "url": "https://swanlab.cn/",
+        "note": "用于记录训练曲线、超参数与本地/云端实验日志。"
+      }
+    ]
+  },
+  {
+    "id": "rl-loss-functions",
+    "title": "RL 损失函数直觉：Importance Sampling、PPO 与 CISPO",
+    "eyebrow": "AGENTIC RL LAB · LOSS FUNCTIONS",
+    "summary": "抛开冗长推导，用 advantage、旧策略 logprob 与新策略 logprob 三个变量，配合具体数值示例拆解 Importance Sampling、PPO 与 CISPO 的差异。",
+    "category": "Agentic RL 专题",
+    "level": "基础",
+    "minutes": 15,
+    "updated": "2026-12-06",
+    "sections": [
+      {
+        "id": "three-variables",
+        "title": "强化学习 Loss 到底在优化什么",
+        "body": "<p>刚从监督微调（SFT）转到强化学习时，最常见的困惑是：SFT 有标准答案，模型预测错就用交叉熵拉回来；可 RL 里回答是模型自己生成的，直到整段话说完才拿到一个最终分数，梯度究竟是怎么作用到每个 token 上的？</p><p>把复杂符号先放到一边，RL 策略梯度损失的本质只有一句话：<strong>如果一条轨迹最终证明有效（正优势），就提高生成这些 token 的概率；如果拖了后腿（负优势），就压低它们的概率。</strong><a href=\"#ref-loss-doc\">[1]</a> 实现这件事只需要三个张量：</p><ul><li><code>advantages</code>（A）：这个 token 所在回答相对平均水平有多好（正数表示奖励，负数表示惩罚）。</li><li><code>sampling_logprobs</code>（log q）：采样生成这条回答时，旧策略对当前 token 的对数概率。</li><li><code>target_logprobs</code>（log p<sub>θ</sub>）：此刻正在更新的新策略对同一个 token 的对数概率。</li></ul><p>把新旧策略的对数概率相减再取指数，就得到<strong>重要性采样比率（probability ratio）</strong>：<code>r = exp(target_logprobs - sampling_logprobs) = p<sub>θ</sub>(x) / q(x)</code>。在刚刚采样完、参数还没迈出第一步的瞬间，新旧策略完全相同，<code>r = 1.0</code>；随着梯度更新推进，模型越来越喜欢这个 token 时 <code>r &gt; 1</code>，越来越排斥时 <code>r &lt; 1</code>。</p>"
+      },
+      {
+        "id": "importance-sampling",
+        "title": "Importance Sampling：最直接的按功劳奖惩",
+        "body": "<p>Importance Sampling（IS）直接把比率乘以优势作为目标，因为优化器默认做最小化，所以代码里加上负号：<a href=\"#ref-loss-doc\">[1]</a></p><pre><code class=\"language-python\">prob_ratio = torch.exp(target_logprobs - sampling_logprobs)\nloss = -(prob_ratio * advantages).sum()</code></pre><p>为什么用概率比率而不是直接用 <code>target_logprobs</code>？因为数据是由旧策略 <code>q</code> 采出来的，而我们要估计新策略 <code>p<sub>θ</sub></code> 下的期望回报，除以 <code>q(x)</code> 正是统计学里修正分布偏移（off-policy bias）的标准做法。</p><div class=\"learn-callout\"><strong>常见误区：为什么 RL 训练里的 loss 经常是负数？</strong><p>在 SFT 中交叉熵恒大于等于 0，loss 越小越接近标准答案；而在 RL 中，我们在最小化 <code>-(ratio × advantage)</code>。当正优势 token 的概率被推高时，乘积为正、加负号后 loss 就是负数。所以判断 RL 有没有学好，绝不能只盯 loss 是否趋近于 0，而要看 <strong>reward 曲线、退化组比例与生成质量</strong>。<a href=\"#ref-loss-doc\">[1]</a></p></div>"
+      },
+      {
+        "id": "ppo-clip",
+        "title": "PPO：给策略更新装上限速门",
+        "body": "<p>纯 Importance Sampling 有一个明显隐患：如果某个 token 的优势很大，或者旧策略概率本来极低，一次更新可能把 <code>r</code> 推到 1.8 甚至 3.0，导致策略分布瞬间崩塌、语言能力退化。PPO（Proximal Policy Optimization）提出用截断（clipping）构造一个保守下界：<a href=\"#ref-ppo\">[2]</a></p><pre><code class=\"language-python\">unclipped = prob_ratio * advantages\nclipped = torch.clamp(prob_ratio, 1.0 - eps_low, 1.0 + eps_high) * advantages\nloss = -torch.minimum(unclipped, clipped).sum()</code></pre><p>看一个具体数值例子（设裁剪区间为 <code>[0.8, 1.2]</code>）：</p><table><thead><tr><th scope=\"col\">场景</th><th scope=\"col\">Advantage (A)</th><th scope=\"col\">当前比率 r</th><th scope=\"col\">unclipped (r×A)</th><th scope=\"col\">clipped (clip(r)×A)</th><th scope=\"col\">取 min 后的结果与梯度</th></tr></thead><tbody><tr><td>好 token 已经涨过头</td><td>+0.5</td><td>1.8</td><td>+0.90</td><td>+0.60</td><td>选中 clipped（+0.60），截断后梯度变 0，不再猛推</td></tr><tr><td>好 token 还没涨够</td><td>+0.5</td><td>1.1</td><td>+0.55</td><td>+0.55</td><td>落在区间内，正常推高概率</td></tr><tr><td>坏 token 已经被压很低</td><td>-0.5</td><td>0.5</td><td>-0.25</td><td>-0.40</td><td>选中 clipped（-0.40），截断后梯度变 0，不再猛压</td></tr><tr><td>坏 token 反而被推高了</td><td>-0.5</td><td>1.4</td><td>-0.70</td><td>-0.60</td><td>选中 unclipped（-0.70），保留梯度把它拉回来</td></tr></tbody></table><p>这个例子说明 <code>torch.minimum</code> 并不是随意取小数，而是只在“更新已经朝正确方向迈过安全边界”时踩刹车；如果策略朝错误方向偏离了，梯度依然完整保留，确保能及时纠偏。</p>"
+      },
+      {
+        "id": "cispo-detach",
+        "title": "CISPO：裁剪权重但不把梯度一刀剪没",
+        "body": "<p>在长链推理任务里，研究发现 PPO 存在一个微妙副作用：一些非常关键但原本概率很低的反思转折词（例如突然自我纠错的 token），一旦 <code>r</code> 超过 <code>1 + ε</code>，PPO 的 <code>min</code> 会把它们的梯度直接清零，导致最稀缺的高价值信号反而学不到。CISPO 的做法是改变裁剪位置——<strong>只裁剪比率并将其 <code>detach()</code> 当作固定系数，真正求导的对象换成 <code>target_logprobs</code></strong>：<a href=\"#ref-loss-doc\">[1]</a><a href=\"#ref-grpo-code\">[3]</a></p><pre><code class=\"language-python\">prob_ratio = torch.exp(target_logprobs - sampling_logprobs)\nclipped_ratio = torch.clamp(prob_ratio, min=clip_low_threshold, max=clip_high_threshold)\ncispo_objective = clipped_ratio.detach() * target_logprobs * advantages\nloss = -cispo_objective.sum()</code></pre><p>对比两者的梯度形态就能看透区别：在 PPO 里，越界 token 的梯度直接变成 0；而在 CISPO 里，<code>clipped_ratio.detach()</code> 把每个 token 的步长倍率封顶在 <code>[clip_low, clip_high]</code>（在 <code>agentic-rl-lab</code> 的 GRPO 示例中默认为 <code>[0.0, 4.0]</code>），相当于给学习力度挂上上限砝码，同时 <code>target_logprobs</code> 的梯度通道始终畅通。<a href=\"#ref-grpo-code\">[3]</a></p>"
+      },
+      {
+        "id": "comparison-practice",
+        "title": "三种 Loss 横向对照与实验练习建议",
+        "body": "<table><thead><tr><th scope=\"col\">损失函数</th><th scope=\"col\">直觉比喻</th><th scope=\"col\">核心表达式</th><th scope=\"col\">在 PyTRIO 中的执行方式</th></tr></thead><tbody><tr><td><code>importance_sampling</code></td><td>按功劳直接发奖金</td><td><code>-(r × A)</code></td><td>云端内置 loss，开销最低、最适合先验通链路</td></tr><tr><td><code>ppo</code></td><td>奖金设安全上限，超界即停</td><td><code>-min(r×A, clip(r)×A)</code></td><td>云端内置 loss，适合多轮或较大步长下防崩塌</td></tr><tr><td><code>cispo</code></td><td>挂固定上限砝码，不断梯度</td><td><code>-(sg(clip(r)) × log p × A)</code></td><td>走 <code>forward_backward_custom</code>，本地 CPU autograd</td></tr></tbody></table><p><strong>动手对照练习</strong>：在 <a href=\"grpo-practice-and-roadmap.html\">GRPO 实战</a> 中，固定同样的基座模型、<code>--seed 42</code>、<code>--steps 10</code>、<code>--batch-size 4</code> 和 <code>--group-size 8</code>，分别用 <code>importance_sampling</code>、<code>ppo</code>、<code>cispo</code> 各跑一次，然后在 SwanLab 同一面板叠加观察 <code>reward</code>、<code>loss_mean</code> 和 <code>cispo/clip_fraction</code>。亲眼看到曲线差异后，下一篇读 <a href=\"grpo-principles.html\">GRPO 原理与代码</a> 会通透得多。</p>"
+      }
+    ],
+    "sources": [
+      {
+        "id": "ref-loss-doc",
+        "title": "Agentic RL Lab · 第 0 篇：强化学习基础-损失函数篇",
+        "url": "https://datawhalechina.github.io/agentic-rl-lab/experiments/loss-functions/",
+        "note": "详细解释 Importance Sampling、PPO 与 CISPO 的直觉与代码对照。"
+      },
+      {
+        "id": "ref-ppo",
+        "title": "Schulman et al. · Proximal Policy Optimization Algorithms",
+        "url": "https://arxiv.org/abs/1707.06347",
+        "note": "PPO 论文原文，定义截断代理目标与保守策略更新。"
+      },
+      {
+        "id": "ref-grpo-code",
+        "title": "Agentic RL Lab · GRPO 同步版源码（01-demo-sync.py）",
+        "url": "https://github.com/datawhalechina/agentic-rl-lab/blob/main/experiments/grpo/01-demo-sync.py",
+        "note": "包含内置 importance_sampling/ppo 调用与本地 custom CISPO loss 实现。"
+      }
+    ]
+  },
+  {
+    "id": "grpo-principles",
+    "title": "GRPO 原理与 PyTRIO 代码逐段拆解",
+    "eyebrow": "AGENTIC RL LAB · TASK 02 · GRPO DEEP DIVE",
+    "summary": "从 DeepSeekMath 论文动机出发，用具体数字示例讲清组内相对优势与退化组，再逐段拆解 01-demo-sync.py 中 prompt、采样、右移对齐与更新的完整闭环。",
+    "category": "Agentic RL 专题",
+    "level": "基础",
+    "minutes": 18,
+    "updated": "2026-12-06",
+    "sections": [
+      {
+        "id": "why-grpo",
+        "title": "为什么提出 GRPO：甩掉沉重的 Critic 模型",
+        "body": "<p>GRPO（Group Relative Policy Optimization）由 DeepSeek-AI 在 2024 年的 <strong>DeepSeekMath</strong> 论文中系统提出。<a href=\"#ref-deepseekmath\">[1]</a> 传统 PPO 属于 Actor-Critic 架构，除了要训练策略模型（Actor）之外，还得同时维护一个规模相当的价值模型（Critic / Value Model），用来给每个 token 估计期望回报基线（baseline）。</p><p>对于大语言模型推理任务，这套架构有两个明显痛点：第一，多养一个同尺寸的 Critic 模型，显存和通信开销直接翻倍；第二，像数学题或代码题往往只有在生成最后一个答案时才有一个 0/1 结果，要让 Critic 精准预测中间几百个推理 token 各自的价值非常困难。</p><p>GRPO 的解法干净利落：<strong>干脆不要 Critic，对同一道题采样一组（G 条）回答，直接拿这组回答的平均分当基线。</strong> 谁比同组平均分高，谁的优势就为正；谁比平均分低，谁的优势就为负。<a href=\"#ref-grpo-doc\">[2]</a></p><div class=\"learn-callout\"><strong>组内相对优势公式</strong><p>原始论文形式为 <code>A<sub>i</sub> = (r<sub>i</sub> - mean(r<sub>1..G</sub>)) / std(r<sub>1..G</sub>)</code>；在 <code>agentic-rl-lab</code> 的 GSM8K 教学代码里为了保持逻辑清晰，采用无标准差缩放的中心化写法 <code>A<sub>i</sub> = r<sub>i</sub> - mean(r<sub>1..G</sub>)</code>，同样能驱动组内优胜劣汰。<a href=\"#ref-grpo-doc\">[2]</a></p></div>"
+      },
+      {
+        "id": "group-example",
+        "title": "用一个例子看懂 Advantage 与退化组（Degenerate Group）",
+        "body": "<p>假设当前 batch 抽到一道 GSM8K 数学题，设定 <code>group_size = 4</code>，模型独立作答 4 次后通过规则判分。对比下面三种常见情况：</p><table><thead><tr><th scope=\"col\">情况</th><th scope=\"col\">4 条回答的 Reward</th><th scope=\"col\">组内均值</th><th scope=\"col\">计算出的 Advantage</th><th scope=\"col\">是否产生训练信号</th></tr></thead><tbody><tr><td>有对有错（理想）</td><td><code>[1, 0, 1, 0]</code></td><td>0.50</td><td><code>[+0.5, -0.5, +0.5, -0.5]</code></td><td>有效：拉高正确思路、压低错误思路</td></tr><tr><td>少数答对（高价值）</td><td><code>[1, 0, 0, 0]</code></td><td>0.25</td><td><code>[+0.75, -0.25, -0.25, -0.25]</code></td><td>有效：唯一答对的轨迹得到强正强化</td></tr><tr><td>全错或全对（退化组）</td><td><code>[0, 0, 0, 0]</code> 或 <code>[1, 1, 1, 1]</code></td><td>0.0 / 1.0</td><td><code>[0, 0, 0, 0]</code></td><td>无效（degenerate）：组内零差异，直接跳过</td></tr></tbody></table><p>注意第三行就是 GRPO 中非常关键的 <strong>退化组（degenerate group）</strong> 现象：题目太难导致全错，或者题目太简单导致全对，整组 advantage 都是 0，算完采样却给不出任何梯度方向。因此源码在发现 <code>all(sample.advantage == 0.0)</code> 时会跳过该题并累计 <code>frac_degenerate</code> 指标——后续的 <a href=\"grpo-practice-and-roadmap.html\">DAPO 动态采样</a> 正是为了解决这一问题而设计的。<a href=\"#ref-grpo-code\">[3]</a></p>"
+      },
+      {
+        "id": "code-walkthrough-1",
+        "title": "代码拆解（上）：Prompt、可验证奖励与组采样",
+        "body": "<p>打开仓库中的 <code>experiments/grpo/01-demo-sync.py</code>，整条训练闭环可以清晰拆成四段。前两段负责“出题 → 采样 → 判分”：<a href=\"#ref-grpo-code\">[3]</a></p><div class=\"learn-flow\"><div><strong>1. 构造 Prompt</strong><span>附带 1 个 few-shot 示例，要求答案写入 <code>\\boxed{}</code></span></div><div><strong>2. 保存旧策略</strong><span><code>save_weights_and_get_sampling_client()</code></span></div><div><strong>3. 组采样</strong><span><code>sample(num_samples=group_size)</code> 取回 tokens 与 old logprobs</span></div><div><strong>4. 规则判分</strong><span>提取最后一个 <code>\\boxed{}</code> 对比 GSM8K 标准答案</span></div></div><pre><code class=\"language-python\"># 1) 提取最后一个 \\boxed{...} 并与标准答案比对（RLVR 可验证奖励）\ndef extract_boxed(text: str) -> str | None:\n    matches = re.findall(r\"\\\\boxed\\{([^}]+)\\}\", text)\n    return matches[-1].strip() if matches else None\n\ndef grade_answer(response: str, ground_truth: str) -> float:\n    answer = extract_boxed(response)\n    if answer is None:\n        return 0.0\n    return 1.0 if normalize_answer(answer) == normalize_answer(ground_truth) else 0.0\n\n# 2) 每个 step 先固化当前 LoRA 权重作为 old policy，再按 group_size 采样\nsampling_client = training_client.save_weights_and_get_sampling_client()\nresult = sampling_client.sample(\n    prompt=trio.ModelInput.from_ints(prompt_tokens),\n    num_samples=group_size,\n    sampling_params=sampling_params,\n    return_text=True,\n).result()</code></pre><p>这里有一个极易忽略的工程细节：采样必须来自当前 step 刚刚固化出来的 <code>sampling_client</code>，并且把返回的 <code>sequence.logprobs</code> 原样存进 <code>RolloutSample</code>。因为后面算重要性比率时，分母里的 <code>sampling_logprobs</code> 必须严格对应生成这条回答时的旧策略分布，绝不能在参数更新之后再去补算。<a href=\"#ref-grpo-doc\">[2]</a></p>"
+      },
+      {
+        "id": "code-walkthrough-2",
+        "title": "代码拆解（下）：右移对齐、Datum 构造与策略更新",
+        "body": "<p>拿到同一题的一组 <code>RolloutSample</code> 并算出组内 <code>advantage</code> 后，代码里最容易写错的一步是把样本打包成 PyTRIO 所需的 <code>Datum</code>。自回归语言模型永远是用位置 <code>t</code> 的输入预测位置 <code>t+1</code> 的目标 token，因此必须做<strong>右移一位对齐</strong>，并把 prompt 区域的损失权重全部清零：<a href=\"#ref-grpo-doc\">[2]</a><a href=\"#ref-grpo-code\">[3]</a></p><pre><code class=\"language-python\">def build_grpo_datum(prompt_tokens: list[int], sample: RolloutSample) -> trio.Datum:\n    observation_len = len(prompt_tokens) - 1\n    input_tokens = prompt_tokens + sample.tokens[:-1]\n    target_tokens = [0] * observation_len + sample.tokens\n    padded_logprobs = [0.0] * observation_len + sample.logprobs\n    padded_advantages = [0.0] * observation_len + [sample.advantage] * len(sample.tokens)\n    return trio.Datum(\n        model_input=trio.ModelInput.from_ints(input_tokens),\n        loss_fn_inputs={\n            \"target_tokens\": np.asarray(target_tokens, dtype=np.int64),\n            \"logprobs\": np.asarray(padded_logprobs, dtype=np.float32),\n            \"advantages\": np.asarray(padded_advantages, dtype=np.float32),\n        },\n    )</code></pre><p>用具体长度验证一次：假设 <code>prompt</code> 长 10 个 token、<code>completion</code> 长 5 个 token，那么 <code>observation_len = 9</code>。输入序列 <code>input_tokens</code> 长度是 <code>10 + 4 = 14</code>（包含整个 prompt 与回答的前 4 个 token）；目标序列 <code>target_tokens</code> 前 9 位填 0、后 5 位恰好对齐回答的 5 个 token，总长也是 14！其中 prompt 的最后一个 token 恰好负责预测 completion 的第 1 个 token，而 prompt 内部的 9 个位置 <code>advantage = 0.0</code>，完全不产生策略梯度。</p><p>最后进入更新阶段：如果 <code>--loss-fn</code> 选的是 <code>importance_sampling</code> 或 <code>ppo</code>，直接调用 <code>training_client.forward_backward(datums, loss_fn=config.loss_fn)</code>；如果选的是 <code>cispo</code>，则调用 <code>forward_backward_custom</code> 在本地用 PyTorch 计算 <code>clipped_ratio.detach() * target_logprobs * advantages</code> 并把梯度传回云端，紧接着执行 <code>training_client.optim_step(adam_params)</code> 完成一次 LoRA 权重更新。<a href=\"#ref-grpo-code\">[3]</a></p>"
+      },
+      {
+        "id": "sync-vs-async",
+        "title": "同步版 01-demo-sync.py 与异步版 02-demo-async.py 的区别",
+        "body": "<p>同目录下除了同步版脚本，还提供了 <code>02-demo-async.py</code>。两者的数学公式、reward 规则和 Datum 构造完全一致，唯一区别在采样吞吐：</p><ul><li><strong>同步版（<code>01-demo-sync.py</code>）</strong>：一个 batch 里按顺序逐题调用 <code>.sample(...).result()</code>，读代码最直观，适合作为算法学习与断点调试的阅读蓝本。</li><li><strong>异步版（<code>02-demo-async.py</code>）</strong>：先把 batch 内所有题目的采样请求一次性提交给云端，拿到 future 列表后再统一等待结果，大幅缩短每步等待时间，更适合跑多组超参对照实验。</li></ul><p>读完代码后，建议用自己的话复述一遍“为什么 <code>observation_len = len(prompt_tokens) - 1</code>”以及“为什么退化组不能产生梯度”。能把这两点讲清楚，就说明真正吃透了 GRPO 的工程实现，接下来可以进入 <a href=\"grpo-practice-and-roadmap.html\">GRPO 训练实战与进阶路线</a> 亲自跑通实验。</p>"
+      }
+    ],
+    "sources": [
+      {
+        "id": "ref-deepseekmath",
+        "title": "Shao et al. · DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+        "url": "https://arxiv.org/abs/2402.03300",
+        "note": "GRPO 原始论文，提出用组内相对奖励替代 Critic 模型。"
+      },
+      {
+        "id": "ref-grpo-doc",
+        "title": "Agentic RL Lab · GRPO 算法拆解与代码解读",
+        "url": "https://datawhalechina.github.io/agentic-rl-lab/experiments/grpo/",
+        "note": "对应 Task 02 的官方正文教程，包含四步循环与右移对齐详解。"
+      },
+      {
+        "id": "ref-grpo-code",
+        "title": "Agentic RL Lab · experiments/grpo 源码目录",
+        "url": "https://github.com/datawhalechina/agentic-rl-lab/tree/main/experiments/grpo",
+        "note": "包含 01-demo-sync.py、02-demo-async.py 与快速启动说明。"
+      },
+      {
+        "id": "ref-gsm8k",
+        "title": "Cobbe et al. · Training Verifiers to Solve Math Word Problems (GSM8K)",
+        "url": "https://arxiv.org/abs/2110.14168",
+        "note": "GSM8K 数学应用题数据集，作为本实验的可验证奖励基准。"
+      }
+    ]
+  },
+  {
+    "id": "grpo-practice-and-roadmap",
+    "title": "GRPO 训练实战、实验分析与 Agentic RL 进阶路线",
+    "eyebrow": "AGENTIC RL LAB · TASK 03 & ROADMAP",
+    "summary": "从低成本烟雾测试到 10 步对比实验，学会解读 SwanLab 训练指标、排查常见异常，并串联 GRPO、DAPO、GSPO、OPD 与多轮工具交互的完整学习路线。",
+    "category": "Agentic RL 专题",
+    "level": "实践",
+    "minutes": 16,
+    "updated": "2026-12-06",
+    "sections": [
+      {
+        "id": "first-run",
+        "title": "从最小烟雾测试到第一个正式 GRPO 实验",
+        "body": "<p>因为采样与训练会消耗云端 PyTRIO 额度，实战的第一条纪律是<strong>先跑极小预算确认链路无报错，再跑正式小规模实验</strong>。GSM8K 数据集会在首次运行时自动拉取并缓存到本地，无需额外下载脚本（若下载超时，可在终端设置 <code>HF_ENDPOINT=https://hf-mirror.com</code>）。<a href=\"#ref-grpo-run\">[1]</a></p><pre><code class=\"language-bash\"># 第一步：1 步烟雾测试（仅验证登录、数据加载、采样与反向链路）\nuv run python experiments/grpo/01-demo-sync.py --steps 1 --batch-size 2 --group-size 2 --max-tokens 64 --loss-fn importance_sampling --swanlab-mode disabled\n\n# 第二步：标准 10 步入门实验（开启 SwanLab 云端记录）\nuv run python experiments/grpo/01-demo-sync.py --steps 10 --batch-size 4 --group-size 8 --max-tokens 512 --loss-fn importance_sampling --swanlab-mode online</code></pre><p>单次训练的采样总条数等于 <code>steps × batch_size × group_size</code>。上面 10 步配置总共采样 <code>10 × 4 × 8 = 320</code> 条回答，每条上限 512 token，通常几分钟就能跑完并在终端打印保存好的 LoRA sampler 权重路径（<code>trio://...</code>）。想加快每步采样速度时，把入口换成 <code>experiments/grpo/02-demo-async.py</code> 即可。<a href=\"#ref-grpo-run\">[1]</a></p>"
+      },
+      {
+        "id": "metrics-diagnosis",
+        "title": "读懂 SwanLab 指标与常见异常排查",
+        "body": "<p>当前 GRPO 示例没有独立的 <code>eval.py</code>，实验分析主要依靠终端日志和 SwanLab 面板里的五项核心指标。看曲线时不要孤立盯着单一条线，而要组合诊断：<a href=\"#ref-grpo-run\">[1]</a></p><table><thead><tr><th scope=\"col\">指标</th><th scope=\"col\">含义</th><th scope=\"col\">正常趋势与异常排查思路</th></tr></thead><tbody><tr><td><code>reward</code></td><td>当前 batch 的平均正确率（0 到 1）</td><td>整体震荡抬升为健康；若连续多步恒为 0，优先检查模型是否未按 <code>\\boxed{}</code> 格式输出，或 <code>max-tokens</code> 过短导致还没写完答案就被截断</td></tr><tr><td><code>frac_degenerate</code></td><td>组内全对或全错而被跳过的题目比例</td><td>过低或适中说明题目难度匹配当前模型；接近 1.0 说明有效梯度极少，可适当增大 <code>group-size</code> 或换难度更合适的数据</td></tr><tr><td><code>rollout/avg_gen_len</code></td><td>平均生成 token 数</td><td>若紧贴 <code>max-tokens</code> 上限，说明大量回答被硬截断，应放宽长度预算或检查模型是否陷入复读循环</td></tr><tr><td><code>train_tokens</code></td><td>本步真正参与梯度更新的 completion token 总数</td><td>若某步为 0，说明整个 batch 全部退化，该步自动跳过优化器更新</td></tr><tr><td><code>loss_mean</code></td><td>当前步平均 RL 损失</td><td>仅反映当步代理目标值（可为负），不能像 SFT 那样要求单调趋近于 0；在 CISPO 下需配合 <code>cispo/clip_fraction</code> 一起看更新是否过猛</td></tr></tbody></table><p>做实验分析报告时，最经典的对照实验是在相同基座模型、<code>--seed 42</code> 和相同采样预算下，仅切换 <code>--loss-fn importance_sampling</code>、<code>--loss-fn ppo</code> 与 <code>--loss-fn cispo</code>，比较三者在 reward 上升斜率、输出长度变化和训练稳定性上的差别。</p>"
+      },
+      {
+        "id": "grpo-dapo-gspo",
+        "title": "从 GRPO 到 DAPO 与 GSPO：核心改进演进",
+        "body": "<p>跑通 GRPO 后，立刻会遇到三个现实问题：退化组浪费算力、低概率探索 token 容易被对称 clip 锁死、长回复按 token 算比率容易失真。仓库紧接着用 DAPO 和 GSPO 展示了社区如何逐个击破这些问题：<a href=\"#ref-roadmap\">[2]</a><a href=\"#ref-dapo\">[3]</a><a href=\"#ref-gspo\">[4]</a></p><table><thead><tr><th scope=\"col\">算法</th><th scope=\"col\">优化单位</th><th scope=\"col\">代表性改进</th><th scope=\"col\">实践时重点观察的权衡</th></tr></thead><tbody><tr><td><strong>GRPO</strong></td><td>Token 级比率</td><td>去掉 Critic，用组内平均分构造相对优势</td><td>基线简洁，但全对/全错的退化组不贡献梯度</td></tr><tr><td><strong>DAPO</strong></td><td>Token 级总均值</td><td>Clip-Higher 非对称裁剪（放宽上界鼓励探索）、Dynamic Sampling（过滤退化组并补采）、Token-level Loss、过长软惩罚</td><td>有效样本率提升，但被过滤掉的采样已经花掉了生成时间与额度</td></tr><tr><td><strong>GSPO</strong></td><td>Sequence 级比率</td><td>对整条回答的 token log-ratio 求均值再取指数，按序列统一裁剪</td><td>避免单 token 异常比率抖动，裁剪阈值不能直接照搬 token 级 PPO</td></tr></tbody></table>"
+      },
+      {
+        "id": "full-roadmap",
+        "title": "Agentic RL 完整进阶路线图",
+        "body": "<p>打通第一阶段策略更新之后，整个 <code>agentic-rl-lab</code> 课程还沿着“教师反馈 → 外部工具交互 → 多模态与长程信用分配”展开成四条清晰脉络：<a href=\"#ref-roadmap\">[2]</a></p><div class=\"learn-flow\"><div><strong>阶段 1 · 策略更新</strong><span>Loss Functions → GRPO → DAPO → GSPO</span></div><div><strong>阶段 2 · 在线蒸馏</strong><span>General OPD → Medical OPD → OPSD</span></div><div><strong>阶段 3 · 工具与环境</strong><span>Search-R1 → ReTool → ALFWorld → Tournament-GRPO</span></div><div><strong>阶段 4 · 复杂长程</strong><span>Vision GRPO → Spec-o3 → TEMPO → AgentOPSD</span></div></div><ul><li><strong>在线蒸馏（OPD / OPSD）</strong>：把稀疏的 0/1 最终奖励换成教师模型逐 token 的反向 KL 反馈；OPSD 更进一步，让带参考解答提示的“第 0 步自己”当老师，实现无外部教师的自蒸馏。</li><li><strong>交互式 Agentic RL（Search-R1 / ReTool / ALFWorld）</strong>：模型在生成中途主动调用搜索引擎、Python 代码沙箱或文字交互环境，并将环境返回拼回上下文。这一阶段最核心的工程原则是 <strong>Observation Mask</strong>——环境返回只参与条件输入，不参与策略梯度，避免模型去“模仿工具输出”。这一步也与本站的 <a href=\"agent-loop.html\">Agent Loop</a> 和 <a href=\"tool-calling.html\">工具与函数调用</a> 形成闭环。</li><li><strong>无标准答案与长程信用分配</strong>：当研究报告没有唯一标准答案时，Tournament-GRPO 用裁判两两淘汰赛构造胜率奖励；面对多轮长轨迹时，TEMPO 与 AgentOPSD 进一步研究“究竟是哪一轮动作做对了或做错了”。</li></ul>"
+      },
+      {
+        "id": "reproducible-template",
+        "title": "一份可复查的实验记录模板",
+        "body": "<p>每次完成一轮训练或提交课程学习打卡时，建议固定留下下面这份最小实验卡，方便未来回看或与他人对齐结论：<a href=\"#ref-roadmap\">[2]</a></p><pre><code class=\"language-text\">实验目标：比较 GRPO 在 GSM8K 上不同 loss_fn 的 10 步训练表现\n基座模型：Qwen/Qwen3.5-4B（LoRA rank=32）\n数据与种子：openai/gsm8k train split，seed=42\n采样预算：steps=10，batch_size=4，group_size=8，max_tokens=512，temperature=1.0\n本次变动变量：--loss-fn = importance_sampling（对照组：ppo / cispo）\n核心观察：\n  1. reward 从起点 X 变化到 Y，frac_degenerate 均值为 Z\n  2. rollout/avg_gen_len 是否逼近 max_tokens 截断线\n  3. 最终 sampler 权重路径与 SwanLab 记录链接\n下一步假设：若退化率偏高，下一轮增大 group_size 或切换至 DAPO 动态采样</code></pre><p>每做完一章都反问自己四个问题：奖励从哪里来、哪些 token 参与了优化、本次实验只改了哪一个变量、结论是否经过同条件对照。坚持这套习惯，强化学习就不再是玄学调参，而是可验证的科学实验。</p>"
+      }
+    ],
+    "sources": [
+      {
+        "id": "ref-grpo-run",
+        "title": "Agentic RL Lab · GRPO 快速启动指南",
+        "url": "https://datawhalechina.github.io/agentic-rl-lab/experiments/grpo/run.html",
+        "note": "对应 Task 03 的运行入口、参数配置、SwanLab 指标与 loss 切换说明。"
+      },
+      {
+        "id": "ref-roadmap",
+        "title": "Agentic RL Lab · 学习路线：从 GRPO 到工具调用与多模态",
+        "url": "https://datawhalechina.github.io/agentic-rl-lab/guide/learning-path.html",
+        "note": "四阶段课程路线图与实验复查四问。"
+      },
+      {
+        "id": "ref-dapo",
+        "title": "Yu et al. · DAPO: An Open-Source LLM Reinforcement Learning System at Scale",
+        "url": "https://arxiv.org/abs/2503.14476",
+        "note": "提出 Clip-Higher、Dynamic Sampling、Token-level Loss 与过长软惩罚。"
+      },
+      {
+        "id": "ref-gspo",
+        "title": "Zheng et al. · Group Sequence Policy Optimization (GSPO)",
+        "url": "https://arxiv.org/abs/2507.18071",
+        "note": "提出序列级长度归一化重要性比率与序列级裁剪。"
+      }
+    ]
+  }
+]
