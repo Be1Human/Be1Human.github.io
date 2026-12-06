@@ -67,3 +67,6 @@ body[data-page="learning"] .blog-header nav{display:flex;color:var(--paper)}
 @media(max-width:760px){.learn-featured{padding:20px}.learn-featured h2{font-size:20px}.learn-compare-demo{padding:19px 16px}.learn-triad{grid-template-columns:1fr;gap:10px}.learn-triad>div{padding:15px}.learn-triad h3{font-size:15px}.learn-triad p{font-size:13px}.learn-compare-demo [data-comparison-panel]{min-height:0}}
 
 .learn-role-summary>div{font-size:13px;line-height:1.9}.learn-role-summary strong{display:block;color:#e9dfcd;font-size:15px;margin-bottom:6px}.learn-role-summary span{color:#bacacc}
+.learn-item-num{font:10px/1 var(--mono);color:#7e98a1;flex-shrink:0;min-width:20px}.learn-tree a:hover .learn-item-num{color:#8bccce}.learn-tree a[aria-current] .learn-item-num{color:#ffaaa3}
+.learn-sec-num{display:inline-block;font:600 14px/1 var(--mono);color:#8bccce;letter-spacing:.5px;margin-right:10px;vertical-align:1px}
+.learn-toc-num{font:9px/1 var(--mono);color:#8bccce;margin-right:6px;opacity:.85}
