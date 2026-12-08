@@ -2,13 +2,76 @@
   "version": 1,
   "sourceName": "AI 热门 20 · 每日精选",
   "sourceUrl": "https://ai-hot20-daily.next-ace-help.chatgpt.site/",
-  "sourceRevision": "e06d66e7c4a9e1993a893e67c7b066a91ce30ca9",
-  "syncedAt": "2026-11-28T12:21:54.555Z",
-  "sourceSha256": "987e9c9c2b6f0097ed8018ce3f361c579e9514c7532b3d571c43671b9818830a",
-  "newest": "2026-11-28",
+  "sourceRevision": "bae498bba8e17964aa0c44e50939ce5ff15e07ca",
+  "syncedAt": "2026-12-08T08:40:44.795Z",
+  "sourceSha256": "62de7edaee2285da66efacd0979f725b4ddc0e9b5c65b0095f7deee7c0193de2",
+  "newest": "2026-12-07",
   "oldest": "2026-10-13",
-  "totalItems": 576,
+  "totalItems": 644,
   "editions": [
+    {
+      "id": "2026-12-07",
+      "date": "2026-12-07",
+      "label": "12 月 7 日",
+      "count": 11,
+      "url": "assets/news/editions/2026-12-07.json"
+    },
+    {
+      "id": "2026-12-06",
+      "date": "2026-12-06",
+      "label": "12 月 6 日",
+      "count": 7,
+      "url": "assets/news/editions/2026-12-06.json"
+    },
+    {
+      "id": "2026-12-05",
+      "date": "2026-12-05",
+      "label": "12 月 5 日",
+      "count": 6,
+      "url": "assets/news/editions/2026-12-05.json"
+    },
+    {
+      "id": "2026-12-04",
+      "date": "2026-12-04",
+      "label": "12 月 4 日",
+      "count": 7,
+      "url": "assets/news/editions/2026-12-04.json"
+    },
+    {
+      "id": "2026-12-03",
+      "date": "2026-12-03",
+      "label": "12 月 3 日",
+      "count": 10,
+      "url": "assets/news/editions/2026-12-03.json"
+    },
+    {
+      "id": "2026-12-02",
+      "date": "2026-12-02",
+      "label": "12 月 2 日",
+      "count": 9,
+      "url": "assets/news/editions/2026-12-02.json"
+    },
+    {
+      "id": "2026-12-01",
+      "date": "2026-12-01",
+      "label": "12 月 1 日",
+      "count": 4,
+      "url": "assets/news/editions/2026-12-01.json"
+    },
+    {
+      "id": "2026-11-30",
+      "date": "2026-11-30",
+      "label": "11 月 30 日",
+      "count": 9,
+      "url": "assets/news/editions/2026-11-30.json"
+    },
+    {
+      "id": "2026-11-29",
+      "date": "2026-11-29",
+      "label": "11 月 29 日 · 5 条非中文原帖",
+      "count": 5,
+      "url": "assets/news/editions/2026-11-29.json"
+    },
     {
       "id": "2026-11-28",
       "date": "2026-11-28",

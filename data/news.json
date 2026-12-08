@@ -2,9 +2,1622 @@
   "version": 1,
   "sourceName": "AI 热门 20 · 每日精选",
   "sourceUrl": "https://ai-hot20-daily.next-ace-help.chatgpt.site",
-  "sourceRevision": "e06d66e7c4a9e1993a893e67c7b066a91ce30ca9",
-  "syncedAt": "2026-11-28T12:21:54.555Z",
+  "sourceRevision": "bae498bba8e17964aa0c44e50939ce5ff15e07ca",
+  "syncedAt": "2026-12-08T08:40:44.795Z",
   "editions": [
+    {
+      "id": "2026-12-07",
+      "date": "2026-12-07",
+      "label": "12 月 7 日",
+      "sourceUrl": "https://ai-hot20-daily.next-ace-help.chatgpt.site/?date=2026-12-07",
+      "items": [
+        {
+          "id": "cc45677298efcb84",
+          "rank": 1,
+          "title": "Game Asset Studio：本地生成 2D 游戏精灵并导出到引擎",
+          "summary": "MIT 开源项目将多方向精灵、动画、地块和音效放到同一套本地工具里，仓库列有 Godot 4 实时同步、Unity 导出和 126 个 MCP 工具。",
+          "category": "游戏开发",
+          "author": "@mapte_fireball",
+          "url": "https://x.com/mapte_fireball/status/2129768349618024493",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/mapte_fireball/status/2129768349618024493"
+            },
+            {
+              "title": "项目官方仓库",
+              "url": "https://github.com/JaySpiffy/GameAssetStudio"
+            }
+          ],
+          "publishedAtISO": "2026-12-07T02:41:58.000Z",
+          "observedAt": "2026-12-07T12:58:24.177Z"
+        },
+        {
+          "id": "d1e7ee6d59186fa0",
+          "rank": 2,
+          "title": "KiCad 工作流：两版 DRC 都是零，还是查出了电源走线瓶颈",
+          "summary": "开源工作流把画原理图、布线、复核供电铜皮和导出制造文件分开检查。仓库案例人工调整布局与关键走线后，过孔从 102 减到 80。",
+          "category": "硬件创客",
+          "author": "@CommunismHaruh1",
+          "url": "https://x.com/CommunismHaruh1/status/2129585819375858118",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/CommunismHaruh1/status/2129585819375858118"
+            },
+            {
+              "title": "项目官方仓库",
+              "url": "https://github.com/hminhphi/kicad-pcb-workflow"
+            }
+          ],
+          "publishedAtISO": "2026-12-06T14:36:39.000Z",
+          "observedAt": "2026-12-07T12:58:24.446Z"
+        },
+        {
+          "id": "36931f631824912e",
+          "rank": 3,
+          "title": "先用 4D 捕捉锁住真人动作，再给生成视频做预演",
+          "summary": "作者把 4D 捕捉的人放进 Blender，用 virtucamera2 带入真实手持镜头运动，再辅助生成视频；特意保留摸脸、握腕和视线移动。",
+          "category": "视频制作",
+          "author": "@KakuDrop",
+          "url": "https://x.com/KakuDrop/status/2129723652858065277",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/KakuDrop/status/2129723652858065277"
+            }
+          ],
+          "publishedAtISO": "2026-12-06T23:44:21.000Z",
+          "observedAt": "2026-12-07T12:58:19.628Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2129723616237584384/img/auWhGughf8SLJGS9.jpg",
+            "alt": "先用 4D 捕捉锁住真人动作，再给生成视频做预演",
+            "type": "video"
+          }
+        },
+        {
+          "id": "a1009bbaba2e6f29",
+          "rank": 4,
+          "title": "按仿真触屏，浏览器里的 3D 设备跟着 PLC 输出动",
+          "summary": "作者用 Claude Code 搭了 PLC 仿真演示。由于模拟器未提供对外接口，Python 读取画面上的数值，再把变化送到 Three.js 场景。",
+          "category": "硬件创客",
+          "author": "@drafter_san",
+          "url": "https://x.com/drafter_san/status/2129863493822128608",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/drafter_san/status/2129863493822128608"
+            }
+          ],
+          "publishedAtISO": "2026-12-07T09:00:02.000Z",
+          "observedAt": "2026-12-07T12:58:27.113Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2129137374559195136/img/aydW55s9AOWSZsmF.jpg",
+            "alt": "按仿真触屏，浏览器里的 3D 设备跟着 PLC 输出动",
+            "type": "video"
+          }
+        },
+        {
+          "id": "806556ee57fff2be",
+          "rank": 5,
+          "title": "Blender 程序化石板路：换随机种子就换铺法和破损",
+          "summary": "作者用一套着色器生成石块分布、轮廓形变和表面破损，并展示实时变化。",
+          "category": "游戏材质",
+          "author": "@_sayanmondal",
+          "url": "https://x.com/_sayanmondal/status/2129560543946240126",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/_sayanmondal/status/2129560543946240126"
+            }
+          ],
+          "publishedAtISO": "2026-12-06T12:56:13.000Z",
+          "observedAt": "2026-12-07T12:58:34.798Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2129560495900487681/img/OVpfqMkwuv2GOLTq.jpg",
+            "alt": "Blender 程序化石板路：换随机种子就换铺法和破损",
+            "type": "video"
+          }
+        },
+        {
+          "id": "29794dad6436fce8",
+          "rank": 6,
+          "title": "ComfyUI 面部姿态动画节点新增 3D 运动演示",
+          "summary": "作者展示了正在打磨的 ComfyUI 面部姿态动画节点，并提到新增 3D 运动。",
+          "category": "创作工具",
+          "author": "@ingi_erlingsson",
+          "url": "https://x.com/ingi_erlingsson/status/2129724213330358773",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/ingi_erlingsson/status/2129724213330358773"
+            }
+          ],
+          "publishedAtISO": "2026-12-06T23:46:35.000Z",
+          "observedAt": "2026-12-07T12:58:19.391Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2129722638561841152/img/wbgQZKV1jlzO5Rts.jpg",
+            "alt": "ComfyUI 面部姿态动画节点新增 3D 运动演示",
+            "type": "video"
+          }
+        },
+        {
+          "id": "a1f18bf0580b0ac0",
+          "rank": 7,
+          "title": "用 Oasis 3D 素材包搭一个 Three.js 游戏原型",
+          "summary": "作者展示使用 Oasis 3D 素材包做的游戏原型，并列出 Three.js、Blender、WebGPU 与 GPT 6.2 Astra。",
+          "category": "游戏开发",
+          "author": "@chetanankola",
+          "url": "https://x.com/chetanankola/status/2129635211759816825",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/chetanankola/status/2129635211759816825"
+            }
+          ],
+          "publishedAtISO": "2026-12-06T17:52:55.000Z",
+          "observedAt": "2026-12-07T12:58:27.235Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2129635092855463937/img/n0KHV9lI28F9iafr.jpg",
+            "alt": "用 Oasis 3D 素材包搭一个 Three.js 游戏原型",
+            "type": "video"
+          }
+        },
+        {
+          "id": "b0162f7ff86cec02",
+          "rank": 8,
+          "title": "用 Blender 搭虚拟放映厅，把已有视频投到银幕上",
+          "summary": "作者给出能交给 Claude Code 等工具的制作提示：把自己的成片转成图像序列，再用 Blender Python 布置银幕与反光地面。",
+          "category": "视频制作",
+          "author": "@aidoga_lab",
+          "url": "https://x.com/aidoga_lab/status/2129766587033129291",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/aidoga_lab/status/2129766587033129291"
+            }
+          ],
+          "publishedAtISO": "2026-12-07T02:34:58.000Z",
+          "observedAt": "2026-12-07T12:58:22.166Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2129766055908388864/img/U3LJ0O-jQwO9bBod.jpg",
+            "alt": "用 Blender 搭虚拟放映厅，把已有视频投到银幕上",
+            "type": "video"
+          }
+        },
+        {
+          "id": "e195269aba603382",
+          "rank": 9,
+          "title": "先用城市 3D 数据排镜头，再生成新宿航拍风格片段",
+          "summary": "作者先在 Blender 导入 PLATEAU 数据规划建筑布局和镜头路线，再生成起始画面，用尾帧续接两段视频。",
+          "category": "视频制作",
+          "author": "@ery_treasure",
+          "url": "https://x.com/ery_treasure/status/2129685583576596843",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/ery_treasure/status/2129685583576596843"
+            }
+          ],
+          "publishedAtISO": "2026-12-06T21:13:05.000Z",
+          "observedAt": "2026-12-07T12:58:21.863Z"
+        },
+        {
+          "id": "813eb9385d2b9a90",
+          "rank": 10,
+          "title": "游戏乌鸦不会折翅：起飞时直接切换两套模型",
+          "summary": "作者没有继续磨一套可折叠翅膀的模型，而是把收翅走路和张翅飞行分两套，并在起飞时快速切换。",
+          "category": "游戏开发",
+          "author": "@ziwenxu_",
+          "url": "https://x.com/ziwenxu_/status/2129474756504121666",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/ziwenxu_/status/2129474756504121666"
+            }
+          ],
+          "publishedAtISO": "2026-12-06T06:45:35.000Z",
+          "observedAt": "2026-12-07T12:58:37.842Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2129474735096344576/img/PVWFGTwW6QDjhx-a.jpg",
+            "alt": "游戏乌鸦不会折翅：起飞时直接切换两套模型",
+            "type": "video"
+          }
+        },
+        {
+          "id": "e07de8d6546e3b65",
+          "rank": 11,
+          "title": "用 Blender 程序化复刻《绝区零》MV 旗帜特效",
+          "summary": "创作者展示了对《绝区零》Prophecy MV 旗帜效果的 Blender 复刻，并称效果完全由程序化方式搭建。",
+          "category": "游戏特效",
+          "author": "@harutan_isme",
+          "url": "https://x.com/harutan_isme/status/2129575374422237223",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/harutan_isme/status/2129575374422237223"
+            }
+          ],
+          "publishedAtISO": "2026-12-06T13:55:09.000Z",
+          "observedAt": "2026-12-07T12:58:35.045Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2129575339961864192/img/f92WEW-Jb5OaiZkV.jpg",
+            "alt": "用 Blender 程序化复刻《绝区零》MV 旗帜特效",
+            "type": "video"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06",
+      "date": "2026-12-06",
+      "label": "12 月 6 日",
+      "sourceUrl": "https://ai-hot20-daily.next-ace-help.chatgpt.site/?date=2026-12-06",
+      "items": [
+        {
+          "id": "42031b6b0a3f6ecb",
+          "rank": 1,
+          "title": "Unity 浴缸车原型：可开、有悬挂，还会拨氮气开关",
+          "summary": "作者用 Meshy、Blender 5.2 和 Unity 6 URP 做出可驾驶的浴缸车；让已绑定的驾驶员在触发加速时拨开关。",
+          "category": "游戏开发",
+          "author": "@Stefan_3D_AI",
+          "url": "https://x.com/Stefan_3D_AI/status/2129510365717565648",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/Stefan_3D_AI/status/2129510365717565648"
+            }
+          ],
+          "publishedAtISO": "2026-12-06T09:36:50.000Z",
+          "observedAt": "2026-12-06T12:35:33.434Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2129509662349479936/img/3hPMFAjLaAXP8V7U.jpg",
+            "alt": "Unity 浴缸车原型：可开、有悬挂，还会拨氮气开关",
+            "type": "video"
+          }
+        },
+        {
+          "id": "d5e3c75e3749f208",
+          "rank": 2,
+          "title": "在 ComfyUI 里从单图做 PBR 贴图，再转动模型看材质",
+          "summary": "一个不用生成模型权重的 ComfyUI 自定义节点，按图像计算六张 PBR 贴图，还能用 Three.js 检查材质。",
+          "category": "三维工具",
+          "author": "@dextune",
+          "url": "https://x.com/dextune/status/2129410247769162134",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/dextune/status/2129410247769162134"
+            },
+            {
+              "title": "节点官方仓库",
+              "url": "https://github.com/aimpowerment/ComfyUI-PBR-Material-Generator"
+            }
+          ],
+          "publishedAtISO": "2026-12-06T02:59:00.000Z",
+          "observedAt": "2026-12-06T12:35:41.463Z"
+        },
+        {
+          "id": "180a4a031aeeda9a",
+          "rank": 3,
+          "title": "Blender 几何节点：让灯点错时下落，再拖出渐隐光尾",
+          "summary": "@raico222 跟着 Claude 用几何节点做节日灯效：随机化下落速度与触发时机，再用命名属性控制尾迹和淡出。",
+          "category": "内容制作",
+          "author": "@raico222",
+          "url": "https://x.com/raico222/status/2129462763491819955",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/raico222/status/2129462763491819955"
+            }
+          ],
+          "publishedAtISO": "2026-12-06T06:27:40.000Z",
+          "observedAt": "2026-12-06T12:35:35.389Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2129460411057762304/img/nEPKfGrT4OcWy_CA.jpg",
+            "alt": "Blender 几何节点：让灯点错时下落，再拖出渐隐光尾",
+            "type": "video"
+          }
+        },
+        {
+          "id": "3658a31203175d85",
+          "rank": 4,
+          "title": "Blender 教学插件构想：用黄框指出下一步该按哪里",
+          "summary": "作者正在开发 Blender 插件，希望把 AI 指令变成界面上的黄框提示，让用户实际操作而不是只读教程。",
+          "category": "三维工具",
+          "author": "@YAMIKEN123",
+          "url": "https://x.com/YAMIKEN123/status/2129456897820627053",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/YAMIKEN123/status/2129456897820627053"
+            }
+          ],
+          "publishedAtISO": "2026-12-06T06:04:22.000Z",
+          "observedAt": "2026-12-06T12:35:37.452Z"
+        },
+        {
+          "id": "327711562497aefb",
+          "rank": 5,
+          "title": "看十字滑块联轴器如何在平行轴错位时传动",
+          "summary": "作者展示 Oldham 联轴器的中间滑块运动，并称利用 AI 设计，计划把这个机构放进一个联轴器迷宫。",
+          "category": "硬件创客",
+          "author": "@sibucho_labo",
+          "url": "https://x.com/sibucho_labo/status/2129506129491214792",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/sibucho_labo/status/2129506129491214792"
+            }
+          ],
+          "publishedAtISO": "2026-12-06T09:20:00.000Z",
+          "observedAt": "2026-12-06T12:35:58.612Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2129352978809421824/img/ppEQaHjf9SAqghuv.jpg",
+            "alt": "看十字滑块联轴器如何在平行轴错位时传动",
+            "type": "video"
+          }
+        },
+        {
+          "id": "f72a35e1f0d18f5a",
+          "rank": 6,
+          "title": "从 Blender 几何节点到 Three.js：网页项目的迁移演示",
+          "summary": "@BausPjam 分享网页开发中把 Blender 几何节点成果带到 Three.js 的示例；原帖展示结果，没有公开转换细节。",
+          "category": "三维工具",
+          "author": "@BausPjam",
+          "url": "https://x.com/BausPjam/status/2129502677675672022",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/BausPjam/status/2129502677675672022"
+            }
+          ],
+          "publishedAtISO": "2026-12-06T09:06:17.000Z",
+          "observedAt": "2026-12-06T12:36:10.036Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2129502181011369984/img/0gUqzk8t4uU2H89U.jpg",
+            "alt": "从 Blender 几何节点到 Three.js：网页项目的迁移演示",
+            "type": "video"
+          }
+        },
+        {
+          "id": "8b6c9b15d579457e",
+          "rank": 7,
+          "title": "游戏 2D 特效：先把草稿做出来，再细化",
+          "summary": "作者分享常用的 2D 游戏特效起稿流程，适合先确定草稿，另附较清晰的完整视频。",
+          "category": "游戏开发",
+          "author": "@doublecats1",
+          "url": "https://x.com/doublecats1/status/2129456681687945716",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/doublecats1/status/2129456681687945716"
+            },
+            {
+              "title": "作者附的高清视频",
+              "url": "https://youtu.be/PyYNV-HWrNs"
+            }
+          ],
+          "publishedAtISO": "2026-12-06T06:03:30.000Z",
+          "observedAt": "2026-12-06T12:36:12.129Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2129456371363913728/img/YaB8kX-PKEmjSGdC.jpg",
+            "alt": "游戏 2D 特效：先把草稿做出来，再细化",
+            "type": "video"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-05",
+      "date": "2026-12-05",
+      "label": "12 月 5 日",
+      "sourceUrl": "https://ai-hot20-daily.next-ace-help.chatgpt.site/?date=2026-12-05",
+      "items": [
+        {
+          "id": "aa059acb07553a40",
+          "rank": 1,
+          "title": "Blender OS：在 Blender 里串起布局、材质、镜头和声音",
+          "summary": "Scenario 的实验性 Blender 扩展把灰盒场景、资产、材质、动画、相机与声音放到同一个工作区，并提供本地 MCP 接口。",
+          "category": "三维工具",
+          "author": "@emmanuel_2m",
+          "url": "https://x.com/emmanuel_2m/status/2128888188290912710",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/emmanuel_2m/status/2128888188290912710"
+            },
+            {
+              "title": "Scenario 官方扩展",
+              "url": "https://github.com/scenario-labs/blender-plugin"
+            }
+          ],
+          "publishedAtISO": "2026-12-04T16:24:31.000Z",
+          "observedAt": "2026-12-05T12:56:54.730Z"
+        },
+        {
+          "id": "cc6a7da8ea3e597b",
+          "rank": 2,
+          "title": "横原测试 Hy3D 3.6：单图生成整个 3D 模型",
+          "summary": "Yokohara 展示一张参考图生成整体模型的效果，这次没有把部件分开生成。作者认为细部比以往保留得更好。",
+          "category": "三维工具",
+          "author": "@Yokohara_h",
+          "url": "https://x.com/Yokohara_h/status/2129060383189332308",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/Yokohara_h/status/2129060383189332308"
+            },
+            {
+              "title": "腾讯发布稿",
+              "url": "https://www.prnewswire.com/news-releases/tencent-launches-hy3d-3-6-to-advance-professional-3d-asset-generation-302952420.html"
+            }
+          ],
+          "publishedAtISO": "2026-12-05T03:48:46.000Z",
+          "observedAt": "2026-12-05T12:57:29.483Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2129060340919091200/img/FtN-DidKYHuFbCSx.jpg",
+            "alt": "横原测试 Hy3D 3.6：单图生成整个 3D 模型",
+            "type": "video"
+          }
+        },
+        {
+          "id": "2bb3a4305460a25e",
+          "rank": 3,
+          "title": "用原生 WebGL2 做一只走过湿沙的 26 足机械兽",
+          "summary": "作者用 Sonnet 5.6 做 Strandbeest 行走演示，称没有使用 Three.js 或外部资产，画面含湿沙地面和 26 条腿的机构。",
+          "category": "游戏开发",
+          "author": "@argofowl",
+          "url": "https://x.com/argofowl/status/2128862322966020346",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/argofowl/status/2128862322966020346"
+            }
+          ],
+          "publishedAtISO": "2026-12-04T14:41:44.000Z",
+          "observedAt": "2026-12-05T12:57:19.509Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2128861841590001664/img/FA9MspG3usuY5rnh.jpg",
+            "alt": "用原生 WebGL2 做一只走过湿沙的 26 足机械兽",
+            "type": "video"
+          }
+        },
+        {
+          "id": "6cbfa8c23d750ac0",
+          "rank": 4,
+          "title": "Python 生成角色、动作和雪雾，Blender Cycles 出片",
+          "summary": "作者用 Claude Code 写 Python，生成角色几何、动画、雪和雾，再用 Cycles 渲染。原帖把代码制作与图像或视频模型生成分开说明。",
+          "category": "内容制作",
+          "author": "@whizz_xD",
+          "url": "https://x.com/whizz_xD/status/2129110673883902311",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/whizz_xD/status/2129110673883902311"
+            }
+          ],
+          "publishedAtISO": "2026-12-05T07:08:36.000Z",
+          "observedAt": "2026-12-05T12:56:56.704Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2129110629306736640/img/Xcxds1AeuDCWUdSR.jpg",
+            "alt": "Python 生成角色、动作和雪雾，Blender Cycles 出片",
+            "type": "video"
+          }
+        },
+        {
+          "id": "d02a8a11f5926384",
+          "rank": 5,
+          "title": "XENEON EDGE 小屏：实拍自用的桌面小组件",
+          "summary": "作者拍下正在使用的 XENEON EDGE 及其小组件，并邀请其他创作者分享用 AI 做的小屏布局。可以看实际使用中的界面安排。",
+          "category": "硬件创客",
+          "author": "@insNote_C",
+          "url": "https://x.com/insNote_C/status/2129114727725040058",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/insNote_C/status/2129114727725040058"
+            }
+          ],
+          "publishedAtISO": "2026-12-05T07:24:42.000Z",
+          "observedAt": "2026-12-05T12:57:27.690Z"
+        },
+        {
+          "id": "5748885d487f622d",
+          "rank": 6,
+          "title": "12 个创作技能按用途分类：视频、时间轴动效与三维",
+          "summary": "作者给 Muse 用户整理了分工明确的技能清单，包括 Remotion 视频、GSAP 动效、Blender 建模和图表。不是模型排行榜。",
+          "category": "内容制作",
+          "author": "@okapi_fukugyo",
+          "url": "https://x.com/okapi_fukugyo/status/2129051702498394287",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/okapi_fukugyo/status/2129051702498394287"
+            }
+          ],
+          "publishedAtISO": "2026-12-05T03:14:16.000Z",
+          "observedAt": "2026-12-05T12:57:25.817Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2129051409861775360/img/lZLe1-G2xuMxoHsD.jpg",
+            "alt": "12 个创作技能按用途分类：视频、时间轴动效与三维",
+            "type": "video"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-04",
+      "date": "2026-12-04",
+      "label": "12 月 4 日",
+      "sourceUrl": "https://ai-hot20-daily.next-ace-help.chatgpt.site/?date=2026-12-04",
+      "items": [
+        {
+          "id": "a9236809b9fb43a1",
+          "rank": 1,
+          "title": "从 ESP32-CAM 到桌面相机：到货后实测再改壳",
+          "summary": "Rusty Meadows 用 Astra 做桌面相机。板子到货前先定外形，拿到板子再实测尺寸、完善相机头部。作者展示了装配成品，并说固件和桌面端也已跑通。",
+          "category": "硬件创客",
+          "author": "@rameadows",
+          "url": "https://x.com/rameadows/status/2128697151450726522",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/rameadows/status/2128697151450726522"
+            }
+          ],
+          "publishedAtISO": "2026-12-04T03:45:24.000Z",
+          "observedAt": "2026-12-04T12:22:18.669Z"
+        },
+        {
+          "id": "9614fb8c040466ec",
+          "rank": 2,
+          "title": "Godot 原型网格：缩放模型时不拉伸格子",
+          "summary": "rAnMA 展示了可调颜色和图案的程序化原型材质，用三平面投影避免网格随模型缩放被拉长；作者在回复里附了两个文件。",
+          "category": "游戏开发",
+          "author": "@r4nM4_64",
+          "url": "https://x.com/r4nM4_64/status/2128761842671775896",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/r4nM4_64/status/2128761842671775896"
+            },
+            {
+              "title": "作者附的代码",
+              "url": "https://t.co/KSH5PKTujv"
+            }
+          ],
+          "publishedAtISO": "2026-12-04T08:02:28.000Z",
+          "observedAt": "2026-12-04T12:22:16.596Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2128757353428520960/img/aHYxSSqcznTGJWvr.jpg",
+            "alt": "Godot 原型网格：缩放模型时不拉伸格子",
+            "type": "video"
+          }
+        },
+        {
+          "id": "fa3ee7ba638239de",
+          "rank": 3,
+          "title": "一套角色模型做多个镜头：Tripo、Mixamo、Blender",
+          "summary": "みどりMidori Tatsuta 用 Tripo 把插画变成一套角色模型，用 Mixamo 上动作，再在 Blender 压低高光与阴影，最后合成日系音乐短片。",
+          "category": "内容制作",
+          "author": "@midori_tatsuta",
+          "url": "https://x.com/midori_tatsuta/status/2128616012283257340",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/midori_tatsuta/status/2128616012283257340"
+            }
+          ],
+          "publishedAtISO": "2026-12-03T22:22:59.000Z",
+          "observedAt": "2026-12-04T12:21:53.268Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2128615996500160512/img/apiZwBVcyka9PhmL.jpg",
+            "alt": "一套角色模型做多个镜头：Tripo、Mixamo、Blender",
+            "type": "video"
+          }
+        },
+        {
+          "id": "5e89687b2ed87dcb",
+          "rank": 4,
+          "title": "Forma：用 Rust 做无界面建模，不是重写完整 Blender",
+          "summary": "@gosrum 介绍面向代理的 Forma。项目提供无界面参数化建模、布尔和预览。官方对照的加速数字仅涉及冷启动、建模求值并导出 GLB。",
+          "category": "三维工具",
+          "author": "@gosrum",
+          "url": "https://x.com/gosrum/status/2128652164642001271",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/gosrum/status/2128652164642001271"
+            },
+            {
+              "title": "Forma 官方仓库与测试范围",
+              "url": "https://github.com/wrong-nebula/forma"
+            }
+          ],
+          "publishedAtISO": "2026-12-04T00:46:39.000Z",
+          "observedAt": "2026-12-04T12:21:49.777Z"
+        },
+        {
+          "id": "c5d2bc0713e2ae5e",
+          "rank": 5,
+          "title": "由代理搭 Blender 布料模拟：同一场景能换镜头重渲",
+          "summary": "John Holliman 展示用代理在 Blender 搭出的布料模拟。衣服、毛巾和毛绒玩具来自模拟场景，作者指出能调整相机再渲。",
+          "category": "内容制作",
+          "author": "@j_h_h_3",
+          "url": "https://x.com/j_h_h_3/status/2128650267516436713",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/j_h_h_3/status/2128650267516436713"
+            }
+          ],
+          "publishedAtISO": "2026-12-04T00:39:06.000Z",
+          "observedAt": "2026-12-04T12:21:51.513Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2128650230426189824/img/YOg9JPdtTdRDO4Lv.jpg",
+            "alt": "由代理搭 Blender 布料模拟：同一场景能换镜头重渲",
+            "type": "video"
+          }
+        },
+        {
+          "id": "5a4303d96971824c",
+          "rank": 6,
+          "title": "给现成车模拍广告：用代码布光、排机位再渲染",
+          "summary": "Özgür Atilla 用现成车模开拍，交给 Claude 用代码设置摄影棚、灯光、材质和机位。作者记录了 Cycles 的出片耗时。",
+          "category": "内容制作",
+          "author": "@theozguratillay",
+          "url": "https://x.com/theozguratillay/status/2128761222312947777",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/theozguratillay/status/2128761222312947777"
+            }
+          ],
+          "publishedAtISO": "2026-12-04T08:00:00.000Z",
+          "observedAt": "2026-12-04T12:21:47.684Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/media/HYp9HpeWYAE68AC.jpg",
+            "alt": "给现成车模拍广告：用代码布光、排机位再渲染",
+            "type": "video"
+          }
+        },
+        {
+          "id": "f928936320825069",
+          "rank": 7,
+          "title": "Code to Video Arena：比较用代码做出来的有声短片",
+          "summary": "DesignArena 新榜让代理用代码做短片，由用户比较渲染后的成片。官方榜单核验时前三为 Claude Fable 5.2、Gemini 4 Neon、GPT‑6.2 Astra（max）。",
+          "category": "内容制作",
+          "author": "@Intelligence_ai",
+          "url": "https://x.com/Intelligence_ai/status/2128595130253001119",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/Intelligence_ai/status/2128595130253001119"
+            },
+            {
+              "title": "Code to Video 官方榜单",
+              "url": "https://www.designarena.ai/leaderboard?board=code-to-video&section=art"
+            }
+          ],
+          "publishedAtISO": "2026-12-03T21:00:01.000Z",
+          "observedAt": "2026-12-04T12:21:54.986Z"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03",
+      "date": "2026-12-03",
+      "label": "12 月 3 日",
+      "sourceUrl": "https://ai-hot20-daily.next-ace-help.chatgpt.site/?date=2026-12-03",
+      "items": [
+        {
+          "id": "2057e4df5b7e65a8",
+          "rank": 1,
+          "title": "ESP32 互动实验：用手机浏览器点亮 LED",
+          "summary": "作者用 Claude Opus 5.5 制作一个 ESP32 入门实验，通过 3D 视图介绍开发板，再展示手机经本地 Wi‑Fi 控制 LED。",
+          "category": "硬件创客",
+          "author": "@0xKapri",
+          "url": "https://x.com/0xKapri/status/2128204313457561749",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/0xKapri/status/2128204313457561749"
+            }
+          ],
+          "publishedAtISO": "2026-12-02T19:07:03.000Z",
+          "observedAt": "2026-12-03T12:18:01.240Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2128135948995047426/img/w-l4PevT4VkG_XOV.jpg",
+            "alt": "ESP32 互动实验：用手机浏览器点亮 LED",
+            "type": "video"
+          }
+        },
+        {
+          "id": "ab04c4ef225d29de",
+          "rank": 2,
+          "title": "Godot 山溪：用落叶和水花交代水流",
+          "summary": "作者用 Codex Astra 6.2 和 Godot 4.7.2 制作约 10 秒的山溪视觉演示：水越过岩石、进入光照下的浅滩，岩缝里有落叶和细小水花。",
+          "category": "游戏开发",
+          "author": "@KanaWorks_AI",
+          "url": "https://x.com/KanaWorks_AI/status/2128294408932241840",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/KanaWorks_AI/status/2128294408932241840"
+            }
+          ],
+          "publishedAtISO": "2026-12-03T01:05:03.000Z",
+          "observedAt": "2026-12-03T12:17:24.151Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2128293331893661696/img/an53JGrA6rE5LJGH.jpg",
+            "alt": "Godot 山溪：用落叶和水花交代水流",
+            "type": "video"
+          }
+        },
+        {
+          "id": "9661588172a96927",
+          "rank": 3,
+          "title": "Steel on Metal：在 Apple 芯片上做刚体仿真",
+          "summary": "Steel on Metal 将 Newton 的 Steel 刚体求解器移植到 Apple Metal。项目支持从 Swift、C 或 Python 批量仿真关节机器人和刚体；原帖展示同一演示在 Metal 和 CUDA 版本运行。",
+          "category": "机器人仿真",
+          "author": "@Luckyballa",
+          "url": "https://x.com/Luckyballa/status/2128288644154953882",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/Luckyballa/status/2128288644154953882"
+            },
+            {
+              "title": "项目源码与要求",
+              "url": "https://github.com/skild-ai/steel-metal"
+            }
+          ],
+          "publishedAtISO": "2026-12-03T00:42:09.000Z",
+          "observedAt": "2026-12-03T12:18:20.149Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2128288607920410624/img/r-4J_WQ9PMY7IsBl.jpg",
+            "alt": "Steel on Metal：在 Apple 芯片上做刚体仿真",
+            "type": "video"
+          }
+        },
+        {
+          "id": "5c8d351c431f2c35",
+          "rank": 4,
+          "title": "Rust/CUDA 跑 MiniMax H3：把冷启动和热启动分开测",
+          "summary": "作者用 Gemini 协助开发 Rust/CUDA 引擎来替换自己的 ComfyUI 工作流。作者的一项 5 秒图生视频测试中，冷启动到导出 112.9→54.8 秒，模型已加载时 57.8→46.6 秒。",
+          "category": "视频制作",
+          "author": "@yu_ichi_suzuki",
+          "url": "https://x.com/yu_ichi_suzuki/status/2128092175967879648",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/yu_ichi_suzuki/status/2128092175967879648"
+            }
+          ],
+          "publishedAtISO": "2026-12-02T11:41:27.000Z",
+          "observedAt": "2026-12-03T12:18:14.933Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2128092103561576448/img/5hw7rYSrHfJt9eGw.jpg",
+            "alt": "Rust/CUDA 跑 MiniMax H3：把冷启动和热启动分开测",
+            "type": "video"
+          }
+        },
+        {
+          "id": "ab6476d340501dfb",
+          "rank": 5,
+          "title": "独立游戏开发日志：让角色走进室内场景",
+          "summary": "作者展示原型中的室内移动，并让 Gemini 4 Neon 协助修改先前生成的模型，使它更适合放进关卡。",
+          "category": "游戏开发",
+          "author": "@KatakataTo41505",
+          "url": "https://x.com/KatakataTo41505/status/2128203857775976948",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/KatakataTo41505/status/2128203857775976948"
+            }
+          ],
+          "publishedAtISO": "2026-12-02T19:05:14.000Z",
+          "observedAt": "2026-12-03T12:18:07.342Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/media/HYKZDtKbAAIW52k?format=jpg&name=small",
+            "alt": "独立游戏开发日志：让角色走进室内场景",
+            "type": "image"
+          }
+        },
+        {
+          "id": "d63a0d9517a71519",
+          "rank": 6,
+          "title": "从二维图纸到网页里的可查看三维模型",
+          "summary": "作者借助 Gemini Neon，把二维图纸做成 Blender 模型，导出 GLB 后放进网页查看器，同时保留原图纸，并按 IFC 分类等信息着色。",
+          "category": "三维工作流",
+          "author": "@sigmode21",
+          "url": "https://x.com/sigmode21/status/2127970605991702832",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/sigmode21/status/2127970605991702832"
+            }
+          ],
+          "publishedAtISO": "2026-12-02T03:38:22.000Z",
+          "observedAt": "2026-12-03T12:18:29.971Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/media/HYgR_KIbsAAkNX_?format=jpg&name=small",
+            "alt": "从二维图纸到网页里的可查看三维模型",
+            "type": "image"
+          }
+        },
+        {
+          "id": "7384067dc90f96f1",
+          "rank": 7,
+          "title": "Three.js 代码短片：风暴中的灯塔",
+          "summary": "作者用 Claude 和 Three.js 做了一段约 75 秒的灯塔短片，称形体、着色器与动画由代码生成，没有导入三维模型或使用 Blender。",
+          "category": "视频制作",
+          "author": "@AIMevzulari",
+          "url": "https://x.com/AIMevzulari/status/2128212078544540129",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/AIMevzulari/status/2128212078544540129"
+            }
+          ],
+          "publishedAtISO": "2026-12-02T19:37:54.000Z",
+          "observedAt": "2026-12-03T12:18:34.635Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2128211465186185216/img/ZS6Zrj3i2peeLGyV.jpg",
+            "alt": "Three.js 代码短片：风暴中的灯塔",
+            "type": "video"
+          }
+        },
+        {
+          "id": "ac653f42a9e41665",
+          "rank": 8,
+          "title": "Figma、SwiftUI 和 Three.js：做一组可玩的反馈动画",
+          "summary": "作者用 Figma 设计页面，让 Claude 实现 SwiftUI 原型，并用 Three.js 做拆包反馈，演示徽章、纸屑、卡片重组和转轮。",
+          "category": "交互设计",
+          "author": "@Ayoubka_",
+          "url": "https://x.com/Ayoubka_/status/2128223987465679133",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/Ayoubka_/status/2128223987465679133"
+            }
+          ],
+          "publishedAtISO": "2026-12-02T20:25:13.000Z",
+          "observedAt": "2026-12-03T12:18:36.950Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2128223938266238976/img/6sPIx89jhWL56o5L.jpg",
+            "alt": "Figma、SwiftUI 和 Three.js：做一组可玩的反馈动画",
+            "type": "video"
+          }
+        },
+        {
+          "id": "dfe7e17c5f0817d9",
+          "rank": 9,
+          "title": "用 Blender 和 Three.js 做网页水族箱",
+          "summary": "作者把制作网页水族箱的任务交给 Codex Cloud，使用 Blender 和 Three.js 做出演示，自报完成约用了 3.5 小时。",
+          "category": "网页三维",
+          "author": "@hajimetwi3",
+          "url": "https://x.com/hajimetwi3/status/2128175815607394556",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/hajimetwi3/status/2128175815607394556"
+            }
+          ],
+          "publishedAtISO": "2026-12-02T17:13:48.000Z",
+          "observedAt": "2026-12-03T12:18:12.231Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2128174001164099585/img/5XHVmQj2uxf08hBf.jpg",
+            "alt": "用 Blender 和 Three.js 做网页水族箱",
+            "type": "video"
+          }
+        },
+        {
+          "id": "57551c3e4557b9c7",
+          "rank": 10,
+          "title": "让 Gemini 用一套现成的 ComfyUI 节点搭视频工作流",
+          "summary": "作者把一段 9 秒视频和自己累计制作的 197 个自定义节点交给 Gemini Neon，要求它使用这套环境设计视频工作流。",
+          "category": "创作工具",
+          "author": "@ingi_erlingsson",
+          "url": "https://x.com/ingi_erlingsson/status/2128269319171965033",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/ingi_erlingsson/status/2128269319171965033"
+            }
+          ],
+          "publishedAtISO": "2026-12-02T23:25:21.000Z",
+          "observedAt": "2026-12-03T12:18:04.591Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2128267862573727744/img/7K0RCmqVhC-nQ4CG.jpg",
+            "alt": "让 Gemini 用一套现成的 ComfyUI 节点搭视频工作流",
+            "type": "video"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-02",
+      "date": "2026-12-02",
+      "label": "12 月 2 日",
+      "sourceUrl": "https://ai-hot20-daily.next-ace-help.chatgpt.site/?date=2026-12-02",
+      "items": [
+        {
+          "id": "c64023980d354e0b",
+          "rank": 1,
+          "title": "ENVAREL：用于 Three.js 的环境系统",
+          "summary": "作者展示正在开发的 Three.js 环境 SDK，将地形、植被、水体和天气放在同一套系统里，面向浏览器游戏。",
+          "category": "游戏开发",
+          "author": "@Alex_Vainshtein",
+          "url": "https://x.com/Alex_Vainshtein/status/2127797601047089201",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/Alex_Vainshtein/status/2127797601047089201"
+            }
+          ],
+          "publishedAtISO": "2026-12-01T16:10:55.000Z",
+          "observedAt": "2026-12-02T12:40:49.711Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2127797499297439744/img/_Ak6VGMRYlOD-V-e.jpg",
+            "alt": "ENVAREL：用于 Three.js 的环境系统",
+            "type": "video"
+          }
+        },
+        {
+          "id": "1c947827ebdab7da",
+          "rank": 2,
+          "title": "Spellcast3D：本地批量制作游戏资产",
+          "summary": "Spellcast3D 将生图、生成三维网格、重拓扑和贴图投射串成一条本地流水线。它按阶段批量处理多个资产，减少反复加载模型。",
+          "category": "3D 资产",
+          "author": "@mapte_fireball",
+          "url": "https://x.com/mapte_fireball/status/2127556572197118109",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/mapte_fireball/status/2127556572197118109"
+            },
+            {
+              "title": "Spellcast3D 源码与安装说明",
+              "url": "https://github.com/IgorAherne/spellcast3d"
+            }
+          ],
+          "publishedAtISO": "2026-12-01T00:13:09.000Z",
+          "observedAt": "2026-12-02T12:40:56.578Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/media/HYYgEYGbMAEK5Ut?format=jpg&name=small",
+            "alt": "Spellcast3D：本地批量制作游戏资产",
+            "type": "image"
+          }
+        },
+        {
+          "id": "5d689640364bdbbf",
+          "rank": 3,
+          "title": "BEN3 接入 ComfyUI：同时输出透明图和遮罩",
+          "summary": "作者发布第三方 ComfyUI 节点与转换权重，可输出透明 RGBA 和遮罩，支持 FP32／FP16，以及分批处理图像或视频帧。",
+          "category": "创作工具",
+          "author": "@studio_yebisu",
+          "url": "https://x.com/studio_yebisu/status/2128035172268535977",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/studio_yebisu/status/2128035172268535977"
+            },
+            {
+              "title": "第三方节点仓库",
+              "url": "https://github.com/yebisu0529-ship-it/ComfyUI-BEN3"
+            },
+            {
+              "title": "BEN3 上游仓库",
+              "url": "https://github.com/PramaLLC/BEN3"
+            }
+          ],
+          "publishedAtISO": "2026-12-02T07:54:56.000Z",
+          "observedAt": "2026-12-02T12:41:01.077Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/media/HYhLjzJagAAPSxN?format=jpg&name=small",
+            "alt": "BEN3 接入 ComfyUI：同时输出透明图和遮罩",
+            "type": "image"
+          }
+        },
+        {
+          "id": "349c4a03c858650c",
+          "rank": 4,
+          "title": "同一个全向路口，从 Blender 移植到 UE5",
+          "summary": "作者把全向人行路口场景移植到 UE5，并让 Claude 参与调校，使 UE5 画面接近 Blender Cycles 版。两版输出都是 1920×1080。",
+          "category": "三维渲染",
+          "author": "@Nkondo_funtech",
+          "url": "https://x.com/Nkondo_funtech/status/2127939196350501022",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/Nkondo_funtech/status/2127939196350501022"
+            }
+          ],
+          "publishedAtISO": "2026-12-02T01:33:34.000Z",
+          "observedAt": "2026-12-02T12:40:40.340Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2127938826161332224/img/mh3Ns41SsrZdrJMX.jpg",
+            "alt": "同一个全向路口，从 Blender 移植到 UE5",
+            "type": "video"
+          }
+        },
+        {
+          "id": "fe99176ca75c9908",
+          "rank": 5,
+          "title": "Three.js 网页动作游戏：手写雨和法术着色器",
+          "summary": "作者用 Fable 5.2 和 fal MCP 制作浏览器动作游戏。Three.js 是作者所列的唯一运行时依赖；雨、景深和法术由自定义 GLSL 实现。",
+          "category": "游戏开发",
+          "author": "@kevin_t_ngo",
+          "url": "https://x.com/kevin_t_ngo/status/2127927131779068262",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/kevin_t_ngo/status/2127927131779068262"
+            }
+          ],
+          "publishedAtISO": "2026-12-02T00:45:37.000Z",
+          "observedAt": "2026-12-02T12:40:43.902Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2127923434516893697/img/ARaM-41PQqNsDZcA.jpg",
+            "alt": "Three.js 网页动作游戏：手写雨和法术着色器",
+            "type": "video"
+          }
+        },
+        {
+          "id": "09d06f6f41de6453",
+          "rank": 6,
+          "title": "在 Codex 侧栏检查 3D 模型拓扑与面数",
+          "summary": "作者展示开发中的 Weekend 3D Character Generator：用 Tripo MCP 生成的模型可以在 Codex 右侧直接查看，并显示拓扑与多边形数。",
+          "category": "3D 资产",
+          "author": "@baku_lab",
+          "url": "https://x.com/baku_lab/status/2127712446123221164",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/baku_lab/status/2127712446123221164"
+            }
+          ],
+          "publishedAtISO": "2026-12-01T10:32:32.000Z",
+          "observedAt": "2026-12-02T12:40:53.955Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2127712366645387266/img/7kUgMt-0qN4qDdPN.jpg",
+            "alt": "在 Codex 侧栏检查 3D 模型拓扑与面数",
+            "type": "video"
+          }
+        },
+        {
+          "id": "1d2d6b39d8c8341f",
+          "rank": 7,
+          "title": "Dusk Train：把三维车厢当动画片场",
+          "summary": "作者用 Gemini 4 Neon、Blender MCP 和 MAGI-2 试做动画，把角色画面合进三维车厢。车厢作为可复用布景，有机会换机位继续拍不同镜头。",
+          "category": "视频制作",
+          "author": "@AiNamanari33743",
+          "url": "https://x.com/AiNamanari33743/status/2127776478335299608",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/AiNamanari33743/status/2127776478335299608"
+            }
+          ],
+          "publishedAtISO": "2026-12-01T14:46:59.000Z",
+          "observedAt": "2026-12-02T12:41:28.526Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2127775824090894337/img/euan5qD131RkBAJA.jpg",
+            "alt": "Dusk Train：把三维车厢当动画片场",
+            "type": "video"
+          }
+        },
+        {
+          "id": "83116b6a34f1da9d",
+          "rank": 8,
+          "title": "同一张飞行员参考，观察两种 Blender 起模方式",
+          "summary": "作者把同一张积木飞行员参考图交给 Opus 5.6 和 Astra 6.2，在 Blender 中对比构建过程：一边从球体起形，另一边从圆柱起形。",
+          "category": "3D 资产",
+          "author": "@N1njaCodex",
+          "url": "https://x.com/N1njaCodex/status/2127766490543784392",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/N1njaCodex/status/2127766490543784392"
+            }
+          ],
+          "publishedAtISO": "2026-12-01T14:07:17.000Z",
+          "observedAt": "2026-12-02T12:41:12.800Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2127766455802327040/img/_SqMieXHGg6G-wTS.jpg",
+            "alt": "同一张飞行员参考，观察两种 Blender 起模方式",
+            "type": "video"
+          }
+        },
+        {
+          "id": "bdbee2d005ddb130",
+          "rank": 9,
+          "title": "Pruna DWD：最后一步直接写出像素",
+          "summary": "Pruna 公布两款图像模型的 DWD 版本，让最后一步直接生成像素，跳过 VAE 解码；发布方报告节约耗时或峰值显存，也指出细纹理可能略软。",
+          "category": "创作工具",
+          "author": "@PrunaAI",
+          "url": "https://x.com/PrunaAI/status/2127810001754370104",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/PrunaAI/status/2127810001754370104"
+            },
+            {
+              "title": "Pruna 官方模型集合",
+              "url": "https://huggingface.co/collections/PrunaAI/pruna-model-watch"
+            }
+          ],
+          "publishedAtISO": "2026-12-01T17:00:11.000Z",
+          "observedAt": "2026-12-02T12:41:40.610Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/ext_tw_video_thumb/2127809980556259328/pu/img/vkUO7mpLl1aefvAd.jpg",
+            "alt": "Pruna DWD：最后一步直接写出像素",
+            "type": "video"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-12-01",
+      "date": "2026-12-01",
+      "label": "12 月 1 日",
+      "sourceUrl": "https://ai-hot20-daily.next-ace-help.chatgpt.site/?date=2026-12-01",
+      "items": [
+        {
+          "id": "ee80cd70ead80036",
+          "rank": 1,
+          "title": "Unlimited-SVG：把位图重绘成可编辑矢量",
+          "summary": "百度 ERNIE 团队发布 Unlimited-SVG，将输入图像重新组织成 SVG 图形和路径。官方提供本地推理代码及权重，约 5 亿是每个 token 激活的参数量，并不是完整模型体量。",
+          "category": "创作工具",
+          "author": "@Baidu_Inc",
+          "url": "https://x.com/Baidu_Inc/status/2127594465800204412",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/Baidu_Inc/status/2127594465800204412"
+            },
+            {
+              "title": "官方仓库",
+              "url": "https://github.com/baidu/Unlimited-SVG"
+            },
+            {
+              "title": "官方模型卡",
+              "url": "https://huggingface.co/baidu/Unlimited-SVG"
+            }
+          ],
+          "publishedAtISO": "2026-12-01T02:43:44.000Z",
+          "observedAt": "2026-12-01T12:57:59.258Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2127580642653458433/img/0wYYC7OKdExGMusz.jpg",
+            "alt": "Unlimited-SVG：把位图重绘成可编辑矢量",
+            "type": "video"
+          }
+        },
+        {
+          "id": "73931aa9a461f5f9",
+          "rank": 2,
+          "title": "同一座加拉塔场景，用四种工具做动画",
+          "summary": "作者让 Claude 分别用 Python、Remotion、Three.js 与 Blender 制作同一加拉塔场景，展示由平面动画到浏览器三维和离线渲染的差异。",
+          "category": "视频制作",
+          "author": "@theozguratillay",
+          "url": "https://x.com/theozguratillay/status/2127462676272222493",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/theozguratillay/status/2127462676272222493"
+            }
+          ],
+          "publishedAtISO": "2026-11-30T18:00:03.000Z",
+          "observedAt": "2026-12-01T12:58:45.753Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2127427495871893505/img/T5dOY7_mRdKhqfMQ.jpg",
+            "alt": "同一座加拉塔场景，用四种工具做动画",
+            "type": "video"
+          }
+        },
+        {
+          "id": "0108a29d02c2d04c",
+          "rank": 3,
+          "title": "AutoPose 2.5：四指角色的抓握测试",
+          "summary": "Blaze Addons 展示 AutoPose 2.5 的手指抓握系统，用 Mixamo 的 Mousey 和 Blender Studio 的 Gabby 测试风格化的四指绑定。原帖是测试预告，不是正式上线公告。",
+          "category": "角色动画",
+          "author": "@BlazeAddons",
+          "url": "https://x.com/BlazeAddons/status/2127117657723793620",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/BlazeAddons/status/2127117657723793620"
+            }
+          ],
+          "publishedAtISO": "2026-11-29T19:09:04.000Z",
+          "observedAt": "2026-12-01T12:58:30.796Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2127116857173786624/img/9zoM57JmZAhTdfjL.jpg",
+            "alt": "AutoPose 2.5：四指角色的抓握测试",
+            "type": "video"
+          }
+        },
+        {
+          "id": "07ebfcf7ed2e6ed5",
+          "rank": 4,
+          "title": "Three.js 场景演示：把网页、模型和声音分开制作",
+          "summary": "作者展示一个 Three.js 场景，说明使用了 Antigravity 中的 Gemini 4 Neon 和自己的 Three.js 技能；模型与声音使用不同制作工具。",
+          "category": "游戏开发",
+          "author": "@majidmanzarpour",
+          "url": "https://x.com/majidmanzarpour/status/2127380436171035107",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/majidmanzarpour/status/2127380436171035107"
+            }
+          ],
+          "publishedAtISO": "2026-11-30T12:33:15.000Z",
+          "observedAt": "2026-12-01T12:58:14.107Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2127380267589316609/img/fK8ZefzSZTCwZLAd.jpg",
+            "alt": "Three.js 场景演示：把网页、模型和声音分开制作",
+            "type": "video"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30",
+      "date": "2026-11-30",
+      "label": "11 月 30 日",
+      "sourceUrl": "https://ai-hot20-daily.next-ace-help.chatgpt.site/?date=2026-11-30",
+      "items": [
+        {
+          "id": "86d7df462f911bef",
+          "rank": 1,
+          "title": "ComfyUI Talkinghead：单张照片跟随音频对口型",
+          "summary": "作者发布 Talkinghead 自定义节点，将人脸照片与录音组合成有口型的视频。不接音频时可用内置英文语音合成；节点代码为 MIT，底层模型及权重另有许可。",
+          "category": "创作工具",
+          "author": "@PhotogenicWeekE",
+          "url": "https://x.com/PhotogenicWeekE/status/2126874485517353411",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/PhotogenicWeekE/status/2126874485517353411"
+            },
+            {
+              "title": "作者仓库与节点文档",
+              "url": "https://github.com/knishika62/Comfyui-talkinghead"
+            }
+          ],
+          "publishedAtISO": "2026-11-29T03:02:47.000Z",
+          "observedAt": "2026-11-30T12:07:47.168Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2126874427321425920/img/D0DqGtGTckvMZ-a5.jpg",
+            "alt": "ComfyUI Talkinghead：单张照片跟随音频对口型",
+            "type": "video"
+          }
+        },
+        {
+          "id": "bc892c821069a94a",
+          "rank": 2,
+          "title": "Three.js 树木远景：用多角度贴图替代远处树网格",
+          "summary": "作者在 Kvyverse 上用 Three.js 做八面体树木 impostor 演示：用按视角切换和混合的贴图表现远景树木，素材制作环节使用 Blender 与 Claude MCP。作者附演示与编辑器源码入口。",
+          "category": "游戏开发",
+          "author": "@vladkrutenyuk",
+          "url": "https://x.com/vladkrutenyuk/status/2126703284819751200",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/vladkrutenyuk/status/2126703284819751200"
+            },
+            {
+              "title": "作者演示入口",
+              "url": "https://kvyverse.com/octahedral-tree-impostors"
+            },
+            {
+              "title": "作者源码场景入口",
+              "url": "https://kvyverse.com/editor/world/6b0041d2e78fe5de949e5722"
+            }
+          ],
+          "publishedAtISO": "2026-11-28T15:42:29.000Z",
+          "observedAt": "2026-11-30T12:09:40.312Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2126703113801207808/img/Ik-Uz_JaCdLLw9Un.jpg",
+            "alt": "Three.js 树木远景：用多角度贴图替代远处树网格",
+            "type": "video"
+          }
+        },
+        {
+          "id": "8fc3c724d95bf13d",
+          "rank": 3,
+          "title": "用真实城市数据做横滨夜景",
+          "summary": "作者让 AI 助手把横滨的 PLATEAU 数据载入 Blender，用地形数据和航拍补底图；摩天轮缺失，由作者按公开规格另外建模。夜景短片在 Blender 渲染之后再做视频处理。",
+          "category": "3D建模",
+          "author": "@KanaWorks_AI",
+          "url": "https://x.com/KanaWorks_AI/status/2126885752009367867",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/KanaWorks_AI/status/2126885752009367867"
+            },
+            {
+              "title": "日本国土交通省 PLATEAU 项目",
+              "url": "https://www.mlit.go.jp/plateau/en/"
+            }
+          ],
+          "publishedAtISO": "2026-11-29T03:47:33.000Z",
+          "observedAt": "2026-11-30T12:07:52.703Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2126885045961121792/img/PNqkwHrt_0UPYMe8.jpg",
+            "alt": "用真实城市数据做横滨夜景",
+            "type": "video"
+          }
+        },
+        {
+          "id": "5550c3ad5024d3b3",
+          "rank": 4,
+          "title": "公开机器人 URDF 转为 30 个可动关节 GLB",
+          "summary": "CodePawl 把 30 个机器人的机器人结构描述转为带关节的 GLB。数据集列出碰撞网格、多个细节档位和相应出处，适合网页或引擎里检查外观与关节。",
+          "category": "机器人硬件",
+          "author": "@anxuanng",
+          "url": "https://x.com/anxuanng/status/2126722799570243789",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/anxuanng/status/2126722799570243789"
+            },
+            {
+              "title": "项目数据集",
+              "url": "https://huggingface.co/datasets/codepawl/open-robots-glb"
+            },
+            {
+              "title": "作者关节预览器",
+              "url": "https://huggingface.co/spaces/codepawl/open-robots-glb-viewer"
+            }
+          ],
+          "publishedAtISO": "2026-11-28T17:00:02.000Z",
+          "observedAt": "2026-11-30T12:08:48.125Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2126431928937250816/img/kz3hPoGNHZERe4jm.jpg",
+            "alt": "公开机器人 URDF 转为 30 个可动关节 GLB",
+            "type": "video"
+          }
+        },
+        {
+          "id": "4dec3750a0997ea8",
+          "rank": 5,
+          "title": "Blender 忍者走路循环：AI 打底，手工修权重",
+          "summary": "作者用 Fable 5.2 写 Blender Python，设置绑定、步态关键帧及布料摇摆。围巾、腰带和头发出现穿模，需要返修；权重由作者手刷。",
+          "category": "角色动画",
+          "author": "@0xKenny1st",
+          "url": "https://x.com/0xKenny1st/status/2127152616337522722",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/0xKenny1st/status/2127152616337522722"
+            }
+          ],
+          "publishedAtISO": "2026-11-29T21:27:58.000Z",
+          "observedAt": "2026-11-30T12:08:03.827Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2127152496808247297/img/y-SbWnvo7UNgSWms.jpg",
+            "alt": "Blender 忍者走路循环：AI 打底，手工修权重",
+            "type": "video"
+          }
+        },
+        {
+          "id": "531ab7d2d1557b12",
+          "rank": 6,
+          "title": "FieldCraft 0.9：电磁腔体仿真接入工程工作流",
+          "summary": "FieldCraft 0.9.0 增加电磁腔体的谐振模态、壁面损耗和各模态品质因数。项目仓库也列出命令行的 MCP 接口，可供 AI 助手调用。",
+          "category": "工程仿真",
+          "author": "@jyviko",
+          "url": "https://x.com/jyviko/status/2127285029961093572",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/jyviko/status/2127285029961093572"
+            },
+            {
+              "title": "项目仓库与命令行文档",
+              "url": "https://github.com/tangency-labs/fieldcraft"
+            }
+          ],
+          "publishedAtISO": "2026-11-30T06:14:08.000Z",
+          "observedAt": "2026-11-30T12:08:40.607Z"
+        },
+        {
+          "id": "01a821327546eb13",
+          "rank": 7,
+          "title": "AI 动画片头：用 Three.js 和 Blender 做预演",
+          "summary": "作者用 Three.js 和 Blender 做预演，以 Niji8 出图、MAGI-2 生成视频、Suno 做配乐，并用 Atlas 改善背景一致性。作者认为背景更稳定，但角色仍会偏离设计，因此未打算当最终片头。",
+          "category": "视频制作",
+          "author": "@MiraMusic_AI",
+          "url": "https://x.com/MiraMusic_AI/status/2126907369246642185",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/MiraMusic_AI/status/2126907369246642185"
+            }
+          ],
+          "publishedAtISO": "2026-11-29T05:13:27.000Z",
+          "observedAt": "2026-11-30T12:09:18.135Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2126906942442676224/img/DKLlvefApxdPGZbX.jpg",
+            "alt": "AI 动画片头：用 Three.js 和 Blender 做预演",
+            "type": "video"
+          }
+        },
+        {
+          "id": "6df0570d73ee8782",
+          "rank": 8,
+          "title": "Godot 拜占庭城建：用代码制作建筑、船与人物",
+          "summary": "作者用 Claude 和 Godot 搭建路网、住房、工作和食物循环，并由脚本拼接墙、瓦、柱、圆顶来生成建筑；船和人物沿用同一套色板与细节层次。",
+          "category": "游戏开发",
+          "author": "@rewind02",
+          "url": "https://x.com/rewind02/status/2126660672012394782",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/rewind02/status/2126660672012394782"
+            }
+          ],
+          "publishedAtISO": "2026-11-28T12:53:10.000Z",
+          "observedAt": "2026-11-30T12:08:19.775Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2126660502503763968/img/q_PGuORrAuYvDpWU.jpg",
+            "alt": "Godot 拜占庭城建：用代码制作建筑、船与人物",
+            "type": "video"
+          }
+        },
+        {
+          "id": "ee424c790c8d5801",
+          "rank": 9,
+          "title": "羊羔短片：先做参考板，再到 Blender 做羊毛和动画",
+          "summary": "作者使用 Fable、Blender MCP 和 Higgsfield MCP。先在 HTML 参考板比选羊种和概念，再生成基础三维模型，最后在 Blender 里做羊毛、动作与渲染。",
+          "category": "3D建模",
+          "author": "@Stefan_3D_AI",
+          "url": "https://x.com/Stefan_3D_AI/status/2126751377510826220",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/Stefan_3D_AI/status/2126751377510826220"
+            }
+          ],
+          "publishedAtISO": "2026-11-28T18:53:36.000Z",
+          "observedAt": "2026-11-30T12:08:28.467Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2126750535974080512/img/BXetsfjVg18HW61D.jpg",
+            "alt": "羊羔短片：先做参考板，再到 Blender 做羊毛和动画",
+            "type": "video"
+          }
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29",
+      "date": "2026-11-29",
+      "label": "11 月 29 日 · 5 条非中文原帖",
+      "sourceUrl": "https://ai-hot20-daily.next-ace-help.chatgpt.site/?date=2026-11-29",
+      "items": [
+        {
+          "id": "cbcd62f945ec391f",
+          "rank": 1,
+          "title": "不靠独立 3D 生成器，让 AI 在 Blender 建公用电话",
+          "summary": "作者让 AI 直接操作 Blender 做公用电话，没有另用三维生成服务。他也指出，部分细节与实物仍有差别。",
+          "category": "3D建模",
+          "author": "@Yokohara_h",
+          "url": "https://x.com/Yokohara_h/status/2126356079672193493",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/Yokohara_h/status/2126356079672193493"
+            }
+          ],
+          "publishedAtISO": "2026-11-27T16:42:49.000Z",
+          "observedAt": "2026-11-29T12:12:36.836Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2126354541100834816/img/Ussb2MQMtmNoAUPI.jpg",
+            "alt": "不靠独立 3D 生成器，让 AI 在 Blender 建公用电话",
+            "type": "video"
+          }
+        },
+        {
+          "id": "fef12b4ba0cfe8f4",
+          "rank": 2,
+          "title": "Powermove V2：可以让代理改面板和特效的编辑器",
+          "summary": "创作者介绍用 Rust 重建的 Powermove V2，并演示让代理修改面板、特效及工作流。 官方仓库提供 Apple Silicon Mac 版。",
+          "category": "内容制作",
+          "author": "@imjudekim",
+          "url": "https://x.com/imjudekim/status/2126574561579970727",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/imjudekim/status/2126574561579970727"
+            },
+            {
+              "title": "Powermove 官方开源仓库",
+              "url": "https://github.com/iterative-computer/powermove"
+            }
+          ],
+          "publishedAtISO": "2026-11-28T07:10:59.000Z",
+          "observedAt": "2026-11-29T12:12:39.926Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2126551195137507328/img/KvtC61SRwb_7H6hd.jpg",
+            "alt": "Powermove V2：可以让代理改面板和特效的编辑器",
+            "type": "video"
+          }
+        },
+        {
+          "id": "11fffd45bed672b4",
+          "rank": 3,
+          "title": "Canopy Passage：用 Three.js 代码做林间第一人称镜头",
+          "summary": "开发者分享用 Astra、Hydrogen 和 Three.js 写出的林间步行镜头，没有使用 Blender 或 UE5。原帖附源码。",
+          "category": "游戏开发",
+          "author": "@positronx_",
+          "url": "https://x.com/positronx_/status/2126392438793388129",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/positronx_/status/2126392438793388129"
+            },
+            {
+              "title": "原帖所附仓库",
+              "url": "https://github.com/shubhu121/canopy-passage"
+            }
+          ],
+          "publishedAtISO": "2026-11-27T19:07:18.000Z",
+          "observedAt": "2026-11-29T12:13:31.725Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2126392294148595713/img/UYsYZ10stkvj8XAK.jpg",
+            "alt": "Canopy Passage：用 Three.js 代码做林间第一人称镜头",
+            "type": "video"
+          }
+        },
+        {
+          "id": "f43045109e1e0462",
+          "rank": 4,
+          "title": "Markov X-Ray：用第一人称单目视频估计三维姿态",
+          "summary": "Markov Robotics 演示从第一人称单目视频估计三维姿态，重点是手与物体接触、有遮挡时的跟踪。",
+          "category": "硬件创客",
+          "author": "@markovrobotics",
+          "url": "https://x.com/markovrobotics/status/2126389768267419793",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/markovrobotics/status/2126389768267419793"
+            }
+          ],
+          "publishedAtISO": "2026-11-27T18:56:41.000Z",
+          "observedAt": "2026-11-29T12:12:47.038Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2126380683325292544/img/bbYHDarw_6zRGAYf.jpg",
+            "alt": "Markov X-Ray：用第一人称单目视频估计三维姿态",
+            "type": "video"
+          }
+        },
+        {
+          "id": "0127a5fc45778aab",
+          "rank": 5,
+          "title": "Booster T2：从仿真训练到真机复现四组动作",
+          "summary": "Booster 展示在 SuperMimic 中训练动作并部署到 T2。厂商的十分钟说法仅指部署，不含训练。",
+          "category": "硬件创客",
+          "author": "@boosterobotics",
+          "url": "https://x.com/boosterobotics/status/2126597481463222640",
+          "sources": [
+            {
+              "title": "原帖",
+              "url": "https://x.com/boosterobotics/status/2126597481463222640"
+            }
+          ],
+          "publishedAtISO": "2026-11-28T08:42:04.000Z",
+          "observedAt": "2026-11-29T12:12:51.074Z",
+          "preview": {
+            "url": "https://pbs.twimg.com/amplify_video_thumb/2126596347776434176/img/YgD5gghrP5qGzW73.jpg",
+            "alt": "Booster T2：从仿真训练到真机复现四组动作",
+            "type": "video"
+          }
+        }
+      ]
+    },
     {
       "id": "2026-11-28",
       "date": "2026-11-28",

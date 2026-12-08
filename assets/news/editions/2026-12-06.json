@@ -1,0 +1,109 @@
+{
+  "id": "2026-12-06",
+  "date": "2026-12-06",
+  "label": "12 月 6 日",
+  "source": "https://ai-hot20-daily.next-ace-help.chatgpt.site/?date=2026-12-06",
+  "items": [
+    {
+      "id": "item-42031b6b0a3f6ecb",
+      "title": "Unity 浴缸车原型：可开、有悬挂，还会拨氮气开关",
+      "summary": "作者用 Meshy、Blender 5.2 和 Unity 6 URP 做出可驾驶的浴缸车；让已绑定的驾驶员在触发加速时拨开关。",
+      "category": "游戏开发",
+      "author": "@Stefan_3D_AI",
+      "publishedAt": "2026-12-06T09:36:50.000Z",
+      "source": "https://x.com/Stefan_3D_AI/status/2129510365717565648",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129509662349479936/img/3hPMFAjLaAXP8V7U.jpg",
+      "imageAlt": "Unity 浴缸车原型：可开、有悬挂，还会拨氮气开关",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-d5e3c75e3749f208",
+      "title": "在 ComfyUI 里从单图做 PBR 贴图，再转动模型看材质",
+      "summary": "一个不用生成模型权重的 ComfyUI 自定义节点，按图像计算六张 PBR 贴图，还能用 Three.js 检查材质。",
+      "category": "三维工具",
+      "author": "@dextune",
+      "publishedAt": "2026-12-06T02:59:00.000Z",
+      "source": "https://x.com/dextune/status/2129410247769162134",
+      "relatedLinks": [
+        {
+          "label": "节点官方仓库",
+          "url": "https://github.com/aimpowerment/ComfyUI-PBR-Material-Generator"
+        }
+      ],
+      "image": "assets/news/item-d5e3c75e3749f208-diagram.svg",
+      "imageAlt": "在 ComfyUI 里从单图做 PBR 贴图，再转动模型看材质：主题示意图，非原帖图片",
+      "imageKind": "diagram"
+    },
+    {
+      "id": "item-180a4a031aeeda9a",
+      "title": "Blender 几何节点：让灯点错时下落，再拖出渐隐光尾",
+      "summary": "@raico222 跟着 Claude 用几何节点做节日灯效：随机化下落速度与触发时机，再用命名属性控制尾迹和淡出。",
+      "category": "内容制作",
+      "author": "@raico222",
+      "publishedAt": "2026-12-06T06:27:40.000Z",
+      "source": "https://x.com/raico222/status/2129462763491819955",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129460411057762304/img/nEPKfGrT4OcWy_CA.jpg",
+      "imageAlt": "Blender 几何节点：让灯点错时下落，再拖出渐隐光尾",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-3658a31203175d85",
+      "title": "Blender 教学插件构想：用黄框指出下一步该按哪里",
+      "summary": "作者正在开发 Blender 插件，希望把 AI 指令变成界面上的黄框提示，让用户实际操作而不是只读教程。",
+      "category": "三维工具",
+      "author": "@YAMIKEN123",
+      "publishedAt": "2026-12-06T06:04:22.000Z",
+      "source": "https://x.com/YAMIKEN123/status/2129456897820627053",
+      "relatedLinks": [],
+      "image": "assets/news/item-3658a31203175d85-diagram.svg",
+      "imageAlt": "Blender 教学插件构想：用黄框指出下一步该按哪里：主题示意图，非原帖图片",
+      "imageKind": "diagram"
+    },
+    {
+      "id": "item-327711562497aefb",
+      "title": "看十字滑块联轴器如何在平行轴错位时传动",
+      "summary": "作者展示 Oldham 联轴器的中间滑块运动，并称利用 AI 设计，计划把这个机构放进一个联轴器迷宫。",
+      "category": "硬件创客",
+      "author": "@sibucho_labo",
+      "publishedAt": "2026-12-06T09:20:00.000Z",
+      "source": "https://x.com/sibucho_labo/status/2129506129491214792",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129352978809421824/img/ppEQaHjf9SAqghuv.jpg",
+      "imageAlt": "看十字滑块联轴器如何在平行轴错位时传动",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-f72a35e1f0d18f5a",
+      "title": "从 Blender 几何节点到 Three.js：网页项目的迁移演示",
+      "summary": "@BausPjam 分享网页开发中把 Blender 几何节点成果带到 Three.js 的示例；原帖展示结果，没有公开转换细节。",
+      "category": "三维工具",
+      "author": "@BausPjam",
+      "publishedAt": "2026-12-06T09:06:17.000Z",
+      "source": "https://x.com/BausPjam/status/2129502677675672022",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129502181011369984/img/0gUqzk8t4uU2H89U.jpg",
+      "imageAlt": "从 Blender 几何节点到 Three.js：网页项目的迁移演示",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-8b6c9b15d579457e",
+      "title": "游戏 2D 特效：先把草稿做出来，再细化",
+      "summary": "作者分享常用的 2D 游戏特效起稿流程，适合先确定草稿，另附较清晰的完整视频。",
+      "category": "游戏开发",
+      "author": "@doublecats1",
+      "publishedAt": "2026-12-06T06:03:30.000Z",
+      "source": "https://x.com/doublecats1/status/2129456681687945716",
+      "relatedLinks": [
+        {
+          "label": "作者附的高清视频",
+          "url": "https://youtu.be/PyYNV-HWrNs"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129456371363913728/img/YaB8kX-PKEmjSGdC.jpg",
+      "imageAlt": "游戏 2D 特效：先把草稿做出来，再细化",
+      "imageKind": "original"
+    }
+  ]
+}

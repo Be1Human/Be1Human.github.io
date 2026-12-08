@@ -1,0 +1,69 @@
+{
+  "id": "2026-12-01",
+  "date": "2026-12-01",
+  "label": "12 月 1 日",
+  "source": "https://ai-hot20-daily.next-ace-help.chatgpt.site/?date=2026-12-01",
+  "items": [
+    {
+      "id": "item-ee80cd70ead80036",
+      "title": "Unlimited-SVG：把位图重绘成可编辑矢量",
+      "summary": "百度 ERNIE 团队发布 Unlimited-SVG，将输入图像重新组织成 SVG 图形和路径。官方提供本地推理代码及权重，约 5 亿是每个 token 激活的参数量，并不是完整模型体量。",
+      "category": "创作工具",
+      "author": "@Baidu_Inc",
+      "publishedAt": "2026-12-01T02:43:44.000Z",
+      "source": "https://x.com/Baidu_Inc/status/2127594465800204412",
+      "relatedLinks": [
+        {
+          "label": "官方仓库",
+          "url": "https://github.com/baidu/Unlimited-SVG"
+        },
+        {
+          "label": "官方模型卡",
+          "url": "https://huggingface.co/baidu/Unlimited-SVG"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127580642653458433/img/0wYYC7OKdExGMusz.jpg",
+      "imageAlt": "Unlimited-SVG：把位图重绘成可编辑矢量",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-73931aa9a461f5f9",
+      "title": "同一座加拉塔场景，用四种工具做动画",
+      "summary": "作者让 Claude 分别用 Python、Remotion、Three.js 与 Blender 制作同一加拉塔场景，展示由平面动画到浏览器三维和离线渲染的差异。",
+      "category": "视频制作",
+      "author": "@theozguratillay",
+      "publishedAt": "2026-11-30T18:00:03.000Z",
+      "source": "https://x.com/theozguratillay/status/2127462676272222493",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127427495871893505/img/T5dOY7_mRdKhqfMQ.jpg",
+      "imageAlt": "同一座加拉塔场景，用四种工具做动画",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-0108a29d02c2d04c",
+      "title": "AutoPose 2.5：四指角色的抓握测试",
+      "summary": "Blaze Addons 展示 AutoPose 2.5 的手指抓握系统，用 Mixamo 的 Mousey 和 Blender Studio 的 Gabby 测试风格化的四指绑定。原帖是测试预告，不是正式上线公告。",
+      "category": "角色动画",
+      "author": "@BlazeAddons",
+      "publishedAt": "2026-11-29T19:09:04.000Z",
+      "source": "https://x.com/BlazeAddons/status/2127117657723793620",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127116857173786624/img/9zoM57JmZAhTdfjL.jpg",
+      "imageAlt": "AutoPose 2.5：四指角色的抓握测试",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-07ebfcf7ed2e6ed5",
+      "title": "Three.js 场景演示：把网页、模型和声音分开制作",
+      "summary": "作者展示一个 Three.js 场景，说明使用了 Antigravity 中的 Gemini 4 Neon 和自己的 Three.js 技能；模型与声音使用不同制作工具。",
+      "category": "游戏开发",
+      "author": "@majidmanzarpour",
+      "publishedAt": "2026-11-30T12:33:15.000Z",
+      "source": "https://x.com/majidmanzarpour/status/2127380436171035107",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127380267589316609/img/fK8ZefzSZTCwZLAd.jpg",
+      "imageAlt": "Three.js 场景演示：把网页、模型和声音分开制作",
+      "imageKind": "original"
+    }
+  ]
+}

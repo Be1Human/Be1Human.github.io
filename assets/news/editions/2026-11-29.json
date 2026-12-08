@@ -1,0 +1,83 @@
+{
+  "id": "2026-11-29",
+  "date": "2026-11-29",
+  "label": "11 月 29 日 · 5 条非中文原帖",
+  "source": "https://ai-hot20-daily.next-ace-help.chatgpt.site/?date=2026-11-29",
+  "items": [
+    {
+      "id": "item-cbcd62f945ec391f",
+      "title": "不靠独立 3D 生成器，让 AI 在 Blender 建公用电话",
+      "summary": "作者让 AI 直接操作 Blender 做公用电话，没有另用三维生成服务。他也指出，部分细节与实物仍有差别。",
+      "category": "3D建模",
+      "author": "@Yokohara_h",
+      "publishedAt": "2026-11-27T16:42:49.000Z",
+      "source": "https://x.com/Yokohara_h/status/2126356079672193493",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126354541100834816/img/Ussb2MQMtmNoAUPI.jpg",
+      "imageAlt": "不靠独立 3D 生成器，让 AI 在 Blender 建公用电话",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-fef12b4ba0cfe8f4",
+      "title": "Powermove V2：可以让代理改面板和特效的编辑器",
+      "summary": "创作者介绍用 Rust 重建的 Powermove V2，并演示让代理修改面板、特效及工作流。 官方仓库提供 Apple Silicon Mac 版。",
+      "category": "内容制作",
+      "author": "@imjudekim",
+      "publishedAt": "2026-11-28T07:10:59.000Z",
+      "source": "https://x.com/imjudekim/status/2126574561579970727",
+      "relatedLinks": [
+        {
+          "label": "Powermove 官方开源仓库",
+          "url": "https://github.com/iterative-computer/powermove"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126551195137507328/img/KvtC61SRwb_7H6hd.jpg",
+      "imageAlt": "Powermove V2：可以让代理改面板和特效的编辑器",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-11fffd45bed672b4",
+      "title": "Canopy Passage：用 Three.js 代码做林间第一人称镜头",
+      "summary": "开发者分享用 Astra、Hydrogen 和 Three.js 写出的林间步行镜头，没有使用 Blender 或 UE5。原帖附源码。",
+      "category": "游戏开发",
+      "author": "@positronx_",
+      "publishedAt": "2026-11-27T19:07:18.000Z",
+      "source": "https://x.com/positronx_/status/2126392438793388129",
+      "relatedLinks": [
+        {
+          "label": "原帖所附仓库",
+          "url": "https://github.com/shubhu121/canopy-passage"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126392294148595713/img/UYsYZ10stkvj8XAK.jpg",
+      "imageAlt": "Canopy Passage：用 Three.js 代码做林间第一人称镜头",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-f43045109e1e0462",
+      "title": "Markov X-Ray：用第一人称单目视频估计三维姿态",
+      "summary": "Markov Robotics 演示从第一人称单目视频估计三维姿态，重点是手与物体接触、有遮挡时的跟踪。",
+      "category": "硬件创客",
+      "author": "@markovrobotics",
+      "publishedAt": "2026-11-27T18:56:41.000Z",
+      "source": "https://x.com/markovrobotics/status/2126389768267419793",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126380683325292544/img/bbYHDarw_6zRGAYf.jpg",
+      "imageAlt": "Markov X-Ray：用第一人称单目视频估计三维姿态",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-0127a5fc45778aab",
+      "title": "Booster T2：从仿真训练到真机复现四组动作",
+      "summary": "Booster 展示在 SuperMimic 中训练动作并部署到 T2。厂商的十分钟说法仅指部署，不含训练。",
+      "category": "硬件创客",
+      "author": "@boosterobotics",
+      "publishedAt": "2026-11-28T08:42:04.000Z",
+      "source": "https://x.com/boosterobotics/status/2126597481463222640",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126596347776434176/img/YgD5gghrP5qGzW73.jpg",
+      "imageAlt": "Booster T2：从仿真训练到真机复现四组动作",
+      "imageKind": "original"
+    }
+  ]
+}

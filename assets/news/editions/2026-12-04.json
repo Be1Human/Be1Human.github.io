@@ -1,0 +1,114 @@
+{
+  "id": "2026-12-04",
+  "date": "2026-12-04",
+  "label": "12 月 4 日",
+  "source": "https://ai-hot20-daily.next-ace-help.chatgpt.site/?date=2026-12-04",
+  "items": [
+    {
+      "id": "item-a9236809b9fb43a1",
+      "title": "从 ESP32-CAM 到桌面相机：到货后实测再改壳",
+      "summary": "Rusty Meadows 用 Astra 做桌面相机。板子到货前先定外形，拿到板子再实测尺寸、完善相机头部。作者展示了装配成品，并说固件和桌面端也已跑通。",
+      "category": "硬件创客",
+      "author": "@rameadows",
+      "publishedAt": "2026-12-04T03:45:24.000Z",
+      "source": "https://x.com/rameadows/status/2128697151450726522",
+      "relatedLinks": [],
+      "image": "assets/news/item-a9236809b9fb43a1-diagram.svg",
+      "imageAlt": "从 ESP32-CAM 到桌面相机：到货后实测再改壳：主题示意图，非原帖图片",
+      "imageKind": "diagram"
+    },
+    {
+      "id": "item-9614fb8c040466ec",
+      "title": "Godot 原型网格：缩放模型时不拉伸格子",
+      "summary": "rAnMA 展示了可调颜色和图案的程序化原型材质，用三平面投影避免网格随模型缩放被拉长；作者在回复里附了两个文件。",
+      "category": "游戏开发",
+      "author": "@r4nM4_64",
+      "publishedAt": "2026-12-04T08:02:28.000Z",
+      "source": "https://x.com/r4nM4_64/status/2128761842671775896",
+      "relatedLinks": [
+        {
+          "label": "作者附的代码",
+          "url": "https://t.co/KSH5PKTujv"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128757353428520960/img/aHYxSSqcznTGJWvr.jpg",
+      "imageAlt": "Godot 原型网格：缩放模型时不拉伸格子",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-fa3ee7ba638239de",
+      "title": "一套角色模型做多个镜头：Tripo、Mixamo、Blender",
+      "summary": "みどりMidori Tatsuta 用 Tripo 把插画变成一套角色模型，用 Mixamo 上动作，再在 Blender 压低高光与阴影，最后合成日系音乐短片。",
+      "category": "内容制作",
+      "author": "@midori_tatsuta",
+      "publishedAt": "2026-12-03T22:22:59.000Z",
+      "source": "https://x.com/midori_tatsuta/status/2128616012283257340",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128615996500160512/img/apiZwBVcyka9PhmL.jpg",
+      "imageAlt": "一套角色模型做多个镜头：Tripo、Mixamo、Blender",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-5e89687b2ed87dcb",
+      "title": "Forma：用 Rust 做无界面建模，不是重写完整 Blender",
+      "summary": "@gosrum 介绍面向代理的 Forma。项目提供无界面参数化建模、布尔和预览。官方对照的加速数字仅涉及冷启动、建模求值并导出 GLB。",
+      "category": "三维工具",
+      "author": "@gosrum",
+      "publishedAt": "2026-12-04T00:46:39.000Z",
+      "source": "https://x.com/gosrum/status/2128652164642001271",
+      "relatedLinks": [
+        {
+          "label": "Forma 官方仓库与测试范围",
+          "url": "https://github.com/wrong-nebula/forma"
+        }
+      ],
+      "image": "assets/news/item-5e89687b2ed87dcb-diagram.svg",
+      "imageAlt": "Forma：用 Rust 做无界面建模，不是重写完整 Blender：主题示意图，非原帖图片",
+      "imageKind": "diagram"
+    },
+    {
+      "id": "item-c5d2bc0713e2ae5e",
+      "title": "由代理搭 Blender 布料模拟：同一场景能换镜头重渲",
+      "summary": "John Holliman 展示用代理在 Blender 搭出的布料模拟。衣服、毛巾和毛绒玩具来自模拟场景，作者指出能调整相机再渲。",
+      "category": "内容制作",
+      "author": "@j_h_h_3",
+      "publishedAt": "2026-12-04T00:39:06.000Z",
+      "source": "https://x.com/j_h_h_3/status/2128650267516436713",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128650230426189824/img/YOg9JPdtTdRDO4Lv.jpg",
+      "imageAlt": "由代理搭 Blender 布料模拟：同一场景能换镜头重渲",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-5a4303d96971824c",
+      "title": "给现成车模拍广告：用代码布光、排机位再渲染",
+      "summary": "Özgür Atilla 用现成车模开拍，交给 Claude 用代码设置摄影棚、灯光、材质和机位。作者记录了 Cycles 的出片耗时。",
+      "category": "内容制作",
+      "author": "@theozguratillay",
+      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "source": "https://x.com/theozguratillay/status/2128761222312947777",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/media/HYp9HpeWYAE68AC.jpg",
+      "imageAlt": "给现成车模拍广告：用代码布光、排机位再渲染",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-f928936320825069",
+      "title": "Code to Video Arena：比较用代码做出来的有声短片",
+      "summary": "DesignArena 新榜让代理用代码做短片，由用户比较渲染后的成片。官方榜单核验时前三为 Claude Fable 5.2、Gemini 4 Neon、GPT‑6.2 Astra（max）。",
+      "category": "内容制作",
+      "author": "@Intelligence_ai",
+      "publishedAt": "2026-12-03T21:00:01.000Z",
+      "source": "https://x.com/Intelligence_ai/status/2128595130253001119",
+      "relatedLinks": [
+        {
+          "label": "Code to Video 官方榜单",
+          "url": "https://www.designarena.ai/leaderboard?board=code-to-video&section=art"
+        }
+      ],
+      "image": "assets/news/item-f928936320825069-diagram.svg",
+      "imageAlt": "Code to Video Arena：比较用代码做出来的有声短片：主题示意图，非原帖图片",
+      "imageKind": "diagram"
+    }
+  ]
+}

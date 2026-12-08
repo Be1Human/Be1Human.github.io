@@ -1,0 +1,158 @@
+{
+  "id": "2026-11-30",
+  "date": "2026-11-30",
+  "label": "11 月 30 日",
+  "source": "https://ai-hot20-daily.next-ace-help.chatgpt.site/?date=2026-11-30",
+  "items": [
+    {
+      "id": "item-86d7df462f911bef",
+      "title": "ComfyUI Talkinghead：单张照片跟随音频对口型",
+      "summary": "作者发布 Talkinghead 自定义节点，将人脸照片与录音组合成有口型的视频。不接音频时可用内置英文语音合成；节点代码为 MIT，底层模型及权重另有许可。",
+      "category": "创作工具",
+      "author": "@PhotogenicWeekE",
+      "publishedAt": "2026-11-29T03:02:47.000Z",
+      "source": "https://x.com/PhotogenicWeekE/status/2126874485517353411",
+      "relatedLinks": [
+        {
+          "label": "作者仓库与节点文档",
+          "url": "https://github.com/knishika62/Comfyui-talkinghead"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126874427321425920/img/D0DqGtGTckvMZ-a5.jpg",
+      "imageAlt": "ComfyUI Talkinghead：单张照片跟随音频对口型",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-bc892c821069a94a",
+      "title": "Three.js 树木远景：用多角度贴图替代远处树网格",
+      "summary": "作者在 Kvyverse 上用 Three.js 做八面体树木 impostor 演示：用按视角切换和混合的贴图表现远景树木，素材制作环节使用 Blender 与 Claude MCP。作者附演示与编辑器源码入口。",
+      "category": "游戏开发",
+      "author": "@vladkrutenyuk",
+      "publishedAt": "2026-11-28T15:42:29.000Z",
+      "source": "https://x.com/vladkrutenyuk/status/2126703284819751200",
+      "relatedLinks": [
+        {
+          "label": "作者演示入口",
+          "url": "https://kvyverse.com/octahedral-tree-impostors"
+        },
+        {
+          "label": "作者源码场景入口",
+          "url": "https://kvyverse.com/editor/world/6b0041d2e78fe5de949e5722"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126703113801207808/img/Ik-Uz_JaCdLLw9Un.jpg",
+      "imageAlt": "Three.js 树木远景：用多角度贴图替代远处树网格",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-8fc3c724d95bf13d",
+      "title": "用真实城市数据做横滨夜景",
+      "summary": "作者让 AI 助手把横滨的 PLATEAU 数据载入 Blender，用地形数据和航拍补底图；摩天轮缺失，由作者按公开规格另外建模。夜景短片在 Blender 渲染之后再做视频处理。",
+      "category": "3D建模",
+      "author": "@KanaWorks_AI",
+      "publishedAt": "2026-11-29T03:47:33.000Z",
+      "source": "https://x.com/KanaWorks_AI/status/2126885752009367867",
+      "relatedLinks": [
+        {
+          "label": "日本国土交通省 PLATEAU 项目",
+          "url": "https://www.mlit.go.jp/plateau/en/"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126885045961121792/img/PNqkwHrt_0UPYMe8.jpg",
+      "imageAlt": "用真实城市数据做横滨夜景",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-5550c3ad5024d3b3",
+      "title": "公开机器人 URDF 转为 30 个可动关节 GLB",
+      "summary": "CodePawl 把 30 个机器人的机器人结构描述转为带关节的 GLB。数据集列出碰撞网格、多个细节档位和相应出处，适合网页或引擎里检查外观与关节。",
+      "category": "机器人硬件",
+      "author": "@anxuanng",
+      "publishedAt": "2026-11-28T17:00:02.000Z",
+      "source": "https://x.com/anxuanng/status/2126722799570243789",
+      "relatedLinks": [
+        {
+          "label": "项目数据集",
+          "url": "https://huggingface.co/datasets/codepawl/open-robots-glb"
+        },
+        {
+          "label": "作者关节预览器",
+          "url": "https://huggingface.co/spaces/codepawl/open-robots-glb-viewer"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126431928937250816/img/kz3hPoGNHZERe4jm.jpg",
+      "imageAlt": "公开机器人 URDF 转为 30 个可动关节 GLB",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-4dec3750a0997ea8",
+      "title": "Blender 忍者走路循环：AI 打底，手工修权重",
+      "summary": "作者用 Fable 5.2 写 Blender Python，设置绑定、步态关键帧及布料摇摆。围巾、腰带和头发出现穿模，需要返修；权重由作者手刷。",
+      "category": "角色动画",
+      "author": "@0xKenny1st",
+      "publishedAt": "2026-11-29T21:27:58.000Z",
+      "source": "https://x.com/0xKenny1st/status/2127152616337522722",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127152496808247297/img/y-SbWnvo7UNgSWms.jpg",
+      "imageAlt": "Blender 忍者走路循环：AI 打底，手工修权重",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-531ab7d2d1557b12",
+      "title": "FieldCraft 0.9：电磁腔体仿真接入工程工作流",
+      "summary": "FieldCraft 0.9.0 增加电磁腔体的谐振模态、壁面损耗和各模态品质因数。项目仓库也列出命令行的 MCP 接口，可供 AI 助手调用。",
+      "category": "工程仿真",
+      "author": "@jyviko",
+      "publishedAt": "2026-11-30T06:14:08.000Z",
+      "source": "https://x.com/jyviko/status/2127285029961093572",
+      "relatedLinks": [
+        {
+          "label": "项目仓库与命令行文档",
+          "url": "https://github.com/tangency-labs/fieldcraft"
+        }
+      ],
+      "image": "assets/news/item-531ab7d2d1557b12-diagram.svg",
+      "imageAlt": "FieldCraft 0.9：电磁腔体仿真接入工程工作流：主题示意图，非原帖图片",
+      "imageKind": "diagram"
+    },
+    {
+      "id": "item-01a821327546eb13",
+      "title": "AI 动画片头：用 Three.js 和 Blender 做预演",
+      "summary": "作者用 Three.js 和 Blender 做预演，以 Niji8 出图、MAGI-2 生成视频、Suno 做配乐，并用 Atlas 改善背景一致性。作者认为背景更稳定，但角色仍会偏离设计，因此未打算当最终片头。",
+      "category": "视频制作",
+      "author": "@MiraMusic_AI",
+      "publishedAt": "2026-11-29T05:13:27.000Z",
+      "source": "https://x.com/MiraMusic_AI/status/2126907369246642185",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126906942442676224/img/DKLlvefApxdPGZbX.jpg",
+      "imageAlt": "AI 动画片头：用 Three.js 和 Blender 做预演",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-6df0570d73ee8782",
+      "title": "Godot 拜占庭城建：用代码制作建筑、船与人物",
+      "summary": "作者用 Claude 和 Godot 搭建路网、住房、工作和食物循环，并由脚本拼接墙、瓦、柱、圆顶来生成建筑；船和人物沿用同一套色板与细节层次。",
+      "category": "游戏开发",
+      "author": "@rewind02",
+      "publishedAt": "2026-11-28T12:53:10.000Z",
+      "source": "https://x.com/rewind02/status/2126660672012394782",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126660502503763968/img/q_PGuORrAuYvDpWU.jpg",
+      "imageAlt": "Godot 拜占庭城建：用代码制作建筑、船与人物",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-ee424c790c8d5801",
+      "title": "羊羔短片：先做参考板，再到 Blender 做羊毛和动画",
+      "summary": "作者使用 Fable、Blender MCP 和 Higgsfield MCP。先在 HTML 参考板比选羊种和概念，再生成基础三维模型，最后在 Blender 里做羊毛、动作与渲染。",
+      "category": "3D建模",
+      "author": "@Stefan_3D_AI",
+      "publishedAt": "2026-11-28T18:53:36.000Z",
+      "source": "https://x.com/Stefan_3D_AI/status/2126751377510826220",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126750535974080512/img/BXetsfjVg18HW61D.jpg",
+      "imageAlt": "羊羔短片：先做参考板，再到 Blender 做羊毛和动画",
+      "imageKind": "original"
+    }
+  ]
+}

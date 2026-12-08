@@ -1,0 +1,144 @@
+{
+  "id": "2026-12-02",
+  "date": "2026-12-02",
+  "label": "12 月 2 日",
+  "source": "https://ai-hot20-daily.next-ace-help.chatgpt.site/?date=2026-12-02",
+  "items": [
+    {
+      "id": "item-c64023980d354e0b",
+      "title": "ENVAREL：用于 Three.js 的环境系统",
+      "summary": "作者展示正在开发的 Three.js 环境 SDK，将地形、植被、水体和天气放在同一套系统里，面向浏览器游戏。",
+      "category": "游戏开发",
+      "author": "@Alex_Vainshtein",
+      "publishedAt": "2026-12-01T16:10:55.000Z",
+      "source": "https://x.com/Alex_Vainshtein/status/2127797601047089201",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127797499297439744/img/_Ak6VGMRYlOD-V-e.jpg",
+      "imageAlt": "ENVAREL：用于 Three.js 的环境系统",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-1c947827ebdab7da",
+      "title": "Spellcast3D：本地批量制作游戏资产",
+      "summary": "Spellcast3D 将生图、生成三维网格、重拓扑和贴图投射串成一条本地流水线。它按阶段批量处理多个资产，减少反复加载模型。",
+      "category": "3D 资产",
+      "author": "@mapte_fireball",
+      "publishedAt": "2026-12-01T00:13:09.000Z",
+      "source": "https://x.com/mapte_fireball/status/2127556572197118109",
+      "relatedLinks": [
+        {
+          "label": "Spellcast3D 源码与安装说明",
+          "url": "https://github.com/IgorAherne/spellcast3d"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HYYgEYGbMAEK5Ut?format=jpg&name=small",
+      "imageAlt": "Spellcast3D：本地批量制作游戏资产",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-5d689640364bdbbf",
+      "title": "BEN3 接入 ComfyUI：同时输出透明图和遮罩",
+      "summary": "作者发布第三方 ComfyUI 节点与转换权重，可输出透明 RGBA 和遮罩，支持 FP32／FP16，以及分批处理图像或视频帧。",
+      "category": "创作工具",
+      "author": "@studio_yebisu",
+      "publishedAt": "2026-12-02T07:54:56.000Z",
+      "source": "https://x.com/studio_yebisu/status/2128035172268535977",
+      "relatedLinks": [
+        {
+          "label": "第三方节点仓库",
+          "url": "https://github.com/yebisu0529-ship-it/ComfyUI-BEN3"
+        },
+        {
+          "label": "BEN3 上游仓库",
+          "url": "https://github.com/PramaLLC/BEN3"
+        }
+      ],
+      "image": "https://pbs.twimg.com/media/HYhLjzJagAAPSxN?format=jpg&name=small",
+      "imageAlt": "BEN3 接入 ComfyUI：同时输出透明图和遮罩",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-349c4a03c858650c",
+      "title": "同一个全向路口，从 Blender 移植到 UE5",
+      "summary": "作者把全向人行路口场景移植到 UE5，并让 Claude 参与调校，使 UE5 画面接近 Blender Cycles 版。两版输出都是 1920×1080。",
+      "category": "三维渲染",
+      "author": "@Nkondo_funtech",
+      "publishedAt": "2026-12-02T01:33:34.000Z",
+      "source": "https://x.com/Nkondo_funtech/status/2127939196350501022",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127938826161332224/img/mh3Ns41SsrZdrJMX.jpg",
+      "imageAlt": "同一个全向路口，从 Blender 移植到 UE5",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-fe99176ca75c9908",
+      "title": "Three.js 网页动作游戏：手写雨和法术着色器",
+      "summary": "作者用 Fable 5.2 和 fal MCP 制作浏览器动作游戏。Three.js 是作者所列的唯一运行时依赖；雨、景深和法术由自定义 GLSL 实现。",
+      "category": "游戏开发",
+      "author": "@kevin_t_ngo",
+      "publishedAt": "2026-12-02T00:45:37.000Z",
+      "source": "https://x.com/kevin_t_ngo/status/2127927131779068262",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127923434516893697/img/ARaM-41PQqNsDZcA.jpg",
+      "imageAlt": "Three.js 网页动作游戏：手写雨和法术着色器",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-09d06f6f41de6453",
+      "title": "在 Codex 侧栏检查 3D 模型拓扑与面数",
+      "summary": "作者展示开发中的 Weekend 3D Character Generator：用 Tripo MCP 生成的模型可以在 Codex 右侧直接查看，并显示拓扑与多边形数。",
+      "category": "3D 资产",
+      "author": "@baku_lab",
+      "publishedAt": "2026-12-01T10:32:32.000Z",
+      "source": "https://x.com/baku_lab/status/2127712446123221164",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127712366645387266/img/7kUgMt-0qN4qDdPN.jpg",
+      "imageAlt": "在 Codex 侧栏检查 3D 模型拓扑与面数",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-1d2d6b39d8c8341f",
+      "title": "Dusk Train：把三维车厢当动画片场",
+      "summary": "作者用 Gemini 4 Neon、Blender MCP 和 MAGI-2 试做动画，把角色画面合进三维车厢。车厢作为可复用布景，有机会换机位继续拍不同镜头。",
+      "category": "视频制作",
+      "author": "@AiNamanari33743",
+      "publishedAt": "2026-12-01T14:46:59.000Z",
+      "source": "https://x.com/AiNamanari33743/status/2127776478335299608",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127775824090894337/img/euan5qD131RkBAJA.jpg",
+      "imageAlt": "Dusk Train：把三维车厢当动画片场",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-83116b6a34f1da9d",
+      "title": "同一张飞行员参考，观察两种 Blender 起模方式",
+      "summary": "作者把同一张积木飞行员参考图交给 Opus 5.6 和 Astra 6.2，在 Blender 中对比构建过程：一边从球体起形，另一边从圆柱起形。",
+      "category": "3D 资产",
+      "author": "@N1njaCodex",
+      "publishedAt": "2026-12-01T14:07:17.000Z",
+      "source": "https://x.com/N1njaCodex/status/2127766490543784392",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127766455802327040/img/_SqMieXHGg6G-wTS.jpg",
+      "imageAlt": "同一张飞行员参考，观察两种 Blender 起模方式",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-bdbee2d005ddb130",
+      "title": "Pruna DWD：最后一步直接写出像素",
+      "summary": "Pruna 公布两款图像模型的 DWD 版本，让最后一步直接生成像素，跳过 VAE 解码；发布方报告节约耗时或峰值显存，也指出细纹理可能略软。",
+      "category": "创作工具",
+      "author": "@PrunaAI",
+      "publishedAt": "2026-12-01T17:00:11.000Z",
+      "source": "https://x.com/PrunaAI/status/2127810001754370104",
+      "relatedLinks": [
+        {
+          "label": "Pruna 官方模型集合",
+          "url": "https://huggingface.co/collections/PrunaAI/pruna-model-watch"
+        }
+      ],
+      "image": "https://pbs.twimg.com/ext_tw_video_thumb/2127809980556259328/pu/img/vkUO7mpLl1aefvAd.jpg",
+      "imageAlt": "Pruna DWD：最后一步直接写出像素",
+      "imageKind": "original"
+    }
+  ]
+}

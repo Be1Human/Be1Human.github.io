@@ -1,0 +1,96 @@
+{
+  "id": "2026-12-05",
+  "date": "2026-12-05",
+  "label": "12 月 5 日",
+  "source": "https://ai-hot20-daily.next-ace-help.chatgpt.site/?date=2026-12-05",
+  "items": [
+    {
+      "id": "item-aa059acb07553a40",
+      "title": "Blender OS：在 Blender 里串起布局、材质、镜头和声音",
+      "summary": "Scenario 的实验性 Blender 扩展把灰盒场景、资产、材质、动画、相机与声音放到同一个工作区，并提供本地 MCP 接口。",
+      "category": "三维工具",
+      "author": "@emmanuel_2m",
+      "publishedAt": "2026-12-04T16:24:31.000Z",
+      "source": "https://x.com/emmanuel_2m/status/2128888188290912710",
+      "relatedLinks": [
+        {
+          "label": "Scenario 官方扩展",
+          "url": "https://github.com/scenario-labs/blender-plugin"
+        }
+      ],
+      "image": "assets/news/item-aa059acb07553a40-diagram.svg",
+      "imageAlt": "Blender OS：在 Blender 里串起布局、材质、镜头和声音：主题示意图，非原帖图片",
+      "imageKind": "diagram"
+    },
+    {
+      "id": "item-cc6a7da8ea3e597b",
+      "title": "横原测试 Hy3D 3.6：单图生成整个 3D 模型",
+      "summary": "Yokohara 展示一张参考图生成整体模型的效果，这次没有把部件分开生成。作者认为细部比以往保留得更好。",
+      "category": "三维工具",
+      "author": "@Yokohara_h",
+      "publishedAt": "2026-12-05T03:48:46.000Z",
+      "source": "https://x.com/Yokohara_h/status/2129060383189332308",
+      "relatedLinks": [
+        {
+          "label": "腾讯发布稿",
+          "url": "https://www.prnewswire.com/news-releases/tencent-launches-hy3d-3-6-to-advance-professional-3d-asset-generation-302952420.html"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129060340919091200/img/FtN-DidKYHuFbCSx.jpg",
+      "imageAlt": "横原测试 Hy3D 3.6：单图生成整个 3D 模型",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-2bb3a4305460a25e",
+      "title": "用原生 WebGL2 做一只走过湿沙的 26 足机械兽",
+      "summary": "作者用 Sonnet 5.6 做 Strandbeest 行走演示，称没有使用 Three.js 或外部资产，画面含湿沙地面和 26 条腿的机构。",
+      "category": "游戏开发",
+      "author": "@argofowl",
+      "publishedAt": "2026-12-04T14:41:44.000Z",
+      "source": "https://x.com/argofowl/status/2128862322966020346",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128861841590001664/img/FA9MspG3usuY5rnh.jpg",
+      "imageAlt": "用原生 WebGL2 做一只走过湿沙的 26 足机械兽",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-6cbfa8c23d750ac0",
+      "title": "Python 生成角色、动作和雪雾，Blender Cycles 出片",
+      "summary": "作者用 Claude Code 写 Python，生成角色几何、动画、雪和雾，再用 Cycles 渲染。原帖把代码制作与图像或视频模型生成分开说明。",
+      "category": "内容制作",
+      "author": "@whizz_xD",
+      "publishedAt": "2026-12-05T07:08:36.000Z",
+      "source": "https://x.com/whizz_xD/status/2129110673883902311",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129110629306736640/img/Xcxds1AeuDCWUdSR.jpg",
+      "imageAlt": "Python 生成角色、动作和雪雾，Blender Cycles 出片",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-d02a8a11f5926384",
+      "title": "XENEON EDGE 小屏：实拍自用的桌面小组件",
+      "summary": "作者拍下正在使用的 XENEON EDGE 及其小组件，并邀请其他创作者分享用 AI 做的小屏布局。可以看实际使用中的界面安排。",
+      "category": "硬件创客",
+      "author": "@insNote_C",
+      "publishedAt": "2026-12-05T07:24:42.000Z",
+      "source": "https://x.com/insNote_C/status/2129114727725040058",
+      "relatedLinks": [],
+      "image": "assets/news/item-d02a8a11f5926384-diagram.svg",
+      "imageAlt": "XENEON EDGE 小屏：实拍自用的桌面小组件：主题示意图，非原帖图片",
+      "imageKind": "diagram"
+    },
+    {
+      "id": "item-5748885d487f622d",
+      "title": "12 个创作技能按用途分类：视频、时间轴动效与三维",
+      "summary": "作者给 Muse 用户整理了分工明确的技能清单，包括 Remotion 视频、GSAP 动效、Blender 建模和图表。不是模型排行榜。",
+      "category": "内容制作",
+      "author": "@okapi_fukugyo",
+      "publishedAt": "2026-12-05T03:14:16.000Z",
+      "source": "https://x.com/okapi_fukugyo/status/2129051702498394287",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129051409861775360/img/lZLe1-G2xuMxoHsD.jpg",
+      "imageAlt": "12 个创作技能按用途分类：视频、时间轴动效与三维",
+      "imageKind": "original"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "id": "2026-12-03",
+  "date": "2026-12-03",
+  "label": "12 月 3 日",
+  "source": "https://ai-hot20-daily.next-ace-help.chatgpt.site/?date=2026-12-03",
+  "items": [
+    {
+      "id": "item-2057e4df5b7e65a8",
+      "title": "ESP32 互动实验：用手机浏览器点亮 LED",
+      "summary": "作者用 Claude Opus 5.5 制作一个 ESP32 入门实验，通过 3D 视图介绍开发板，再展示手机经本地 Wi‑Fi 控制 LED。",
+      "category": "硬件创客",
+      "author": "@0xKapri",
+      "publishedAt": "2026-12-02T19:07:03.000Z",
+      "source": "https://x.com/0xKapri/status/2128204313457561749",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128135948995047426/img/w-l4PevT4VkG_XOV.jpg",
+      "imageAlt": "ESP32 互动实验：用手机浏览器点亮 LED",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-ab04c4ef225d29de",
+      "title": "Godot 山溪：用落叶和水花交代水流",
+      "summary": "作者用 Codex Astra 6.2 和 Godot 4.7.2 制作约 10 秒的山溪视觉演示：水越过岩石、进入光照下的浅滩，岩缝里有落叶和细小水花。",
+      "category": "游戏开发",
+      "author": "@KanaWorks_AI",
+      "publishedAt": "2026-12-03T01:05:03.000Z",
+      "source": "https://x.com/KanaWorks_AI/status/2128294408932241840",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128293331893661696/img/an53JGrA6rE5LJGH.jpg",
+      "imageAlt": "Godot 山溪：用落叶和水花交代水流",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-9661588172a96927",
+      "title": "Steel on Metal：在 Apple 芯片上做刚体仿真",
+      "summary": "Steel on Metal 将 Newton 的 Steel 刚体求解器移植到 Apple Metal。项目支持从 Swift、C 或 Python 批量仿真关节机器人和刚体；原帖展示同一演示在 Metal 和 CUDA 版本运行。",
+      "category": "机器人仿真",
+      "author": "@Luckyballa",
+      "publishedAt": "2026-12-03T00:42:09.000Z",
+      "source": "https://x.com/Luckyballa/status/2128288644154953882",
+      "relatedLinks": [
+        {
+          "label": "项目源码与要求",
+          "url": "https://github.com/skild-ai/steel-metal"
+        }
+      ],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128288607920410624/img/r-4J_WQ9PMY7IsBl.jpg",
+      "imageAlt": "Steel on Metal：在 Apple 芯片上做刚体仿真",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-5c8d351c431f2c35",
+      "title": "Rust/CUDA 跑 MiniMax H3：把冷启动和热启动分开测",
+      "summary": "作者用 Gemini 协助开发 Rust/CUDA 引擎来替换自己的 ComfyUI 工作流。作者的一项 5 秒图生视频测试中，冷启动到导出 112.9→54.8 秒，模型已加载时 57.8→46.6 秒。",
+      "category": "视频制作",
+      "author": "@yu_ichi_suzuki",
+      "publishedAt": "2026-12-02T11:41:27.000Z",
+      "source": "https://x.com/yu_ichi_suzuki/status/2128092175967879648",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128092103561576448/img/5hw7rYSrHfJt9eGw.jpg",
+      "imageAlt": "Rust/CUDA 跑 MiniMax H3：把冷启动和热启动分开测",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-ab6476d340501dfb",
+      "title": "独立游戏开发日志：让角色走进室内场景",
+      "summary": "作者展示原型中的室内移动，并让 Gemini 4 Neon 协助修改先前生成的模型，使它更适合放进关卡。",
+      "category": "游戏开发",
+      "author": "@KatakataTo41505",
+      "publishedAt": "2026-12-02T19:05:14.000Z",
+      "source": "https://x.com/KatakataTo41505/status/2128203857775976948",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/media/HYKZDtKbAAIW52k?format=jpg&name=small",
+      "imageAlt": "独立游戏开发日志：让角色走进室内场景",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-d63a0d9517a71519",
+      "title": "从二维图纸到网页里的可查看三维模型",
+      "summary": "作者借助 Gemini Neon，把二维图纸做成 Blender 模型，导出 GLB 后放进网页查看器，同时保留原图纸，并按 IFC 分类等信息着色。",
+      "category": "三维工作流",
+      "author": "@sigmode21",
+      "publishedAt": "2026-12-02T03:38:22.000Z",
+      "source": "https://x.com/sigmode21/status/2127970605991702832",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/media/HYgR_KIbsAAkNX_?format=jpg&name=small",
+      "imageAlt": "从二维图纸到网页里的可查看三维模型",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-7384067dc90f96f1",
+      "title": "Three.js 代码短片：风暴中的灯塔",
+      "summary": "作者用 Claude 和 Three.js 做了一段约 75 秒的灯塔短片，称形体、着色器与动画由代码生成，没有导入三维模型或使用 Blender。",
+      "category": "视频制作",
+      "author": "@AIMevzulari",
+      "publishedAt": "2026-12-02T19:37:54.000Z",
+      "source": "https://x.com/AIMevzulari/status/2128212078544540129",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128211465186185216/img/ZS6Zrj3i2peeLGyV.jpg",
+      "imageAlt": "Three.js 代码短片：风暴中的灯塔",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-ac653f42a9e41665",
+      "title": "Figma、SwiftUI 和 Three.js：做一组可玩的反馈动画",
+      "summary": "作者用 Figma 设计页面，让 Claude 实现 SwiftUI 原型，并用 Three.js 做拆包反馈，演示徽章、纸屑、卡片重组和转轮。",
+      "category": "交互设计",
+      "author": "@Ayoubka_",
+      "publishedAt": "2026-12-02T20:25:13.000Z",
+      "source": "https://x.com/Ayoubka_/status/2128223987465679133",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128223938266238976/img/6sPIx89jhWL56o5L.jpg",
+      "imageAlt": "Figma、SwiftUI 和 Three.js：做一组可玩的反馈动画",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-dfe7e17c5f0817d9",
+      "title": "用 Blender 和 Three.js 做网页水族箱",
+      "summary": "作者把制作网页水族箱的任务交给 Codex Cloud，使用 Blender 和 Three.js 做出演示，自报完成约用了 3.5 小时。",
+      "category": "网页三维",
+      "author": "@hajimetwi3",
+      "publishedAt": "2026-12-02T17:13:48.000Z",
+      "source": "https://x.com/hajimetwi3/status/2128175815607394556",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128174001164099585/img/5XHVmQj2uxf08hBf.jpg",
+      "imageAlt": "用 Blender 和 Three.js 做网页水族箱",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-57551c3e4557b9c7",
+      "title": "让 Gemini 用一套现成的 ComfyUI 节点搭视频工作流",
+      "summary": "作者把一段 9 秒视频和自己累计制作的 197 个自定义节点交给 Gemini Neon，要求它使用这套环境设计视频工作流。",
+      "category": "创作工具",
+      "author": "@ingi_erlingsson",
+      "publishedAt": "2026-12-02T23:25:21.000Z",
+      "source": "https://x.com/ingi_erlingsson/status/2128269319171965033",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128267862573727744/img/7K0RCmqVhC-nQ4CG.jpg",
+      "imageAlt": "让 Gemini 用一套现成的 ComfyUI 节点搭视频工作流",
+      "imageKind": "original"
+    }
+  ]
+}

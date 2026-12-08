@@ -1,0 +1,161 @@
+{
+  "id": "2026-12-07",
+  "date": "2026-12-07",
+  "label": "12 月 7 日",
+  "source": "https://ai-hot20-daily.next-ace-help.chatgpt.site/?date=2026-12-07",
+  "items": [
+    {
+      "id": "item-cc45677298efcb84",
+      "title": "Game Asset Studio：本地生成 2D 游戏精灵并导出到引擎",
+      "summary": "MIT 开源项目将多方向精灵、动画、地块和音效放到同一套本地工具里，仓库列有 Godot 4 实时同步、Unity 导出和 126 个 MCP 工具。",
+      "category": "游戏开发",
+      "author": "@mapte_fireball",
+      "publishedAt": "2026-12-07T02:41:58.000Z",
+      "source": "https://x.com/mapte_fireball/status/2129768349618024493",
+      "relatedLinks": [
+        {
+          "label": "项目官方仓库",
+          "url": "https://github.com/JaySpiffy/GameAssetStudio"
+        }
+      ],
+      "image": "assets/news/item-cc45677298efcb84-diagram.svg",
+      "imageAlt": "Game Asset Studio：本地生成 2D 游戏精灵并导出到引擎：主题示意图，非原帖图片",
+      "imageKind": "diagram"
+    },
+    {
+      "id": "item-d1e7ee6d59186fa0",
+      "title": "KiCad 工作流：两版 DRC 都是零，还是查出了电源走线瓶颈",
+      "summary": "开源工作流把画原理图、布线、复核供电铜皮和导出制造文件分开检查。仓库案例人工调整布局与关键走线后，过孔从 102 减到 80。",
+      "category": "硬件创客",
+      "author": "@CommunismHaruh1",
+      "publishedAt": "2026-12-06T14:36:39.000Z",
+      "source": "https://x.com/CommunismHaruh1/status/2129585819375858118",
+      "relatedLinks": [
+        {
+          "label": "项目官方仓库",
+          "url": "https://github.com/hminhphi/kicad-pcb-workflow"
+        }
+      ],
+      "image": "assets/news/item-d1e7ee6d59186fa0-diagram.svg",
+      "imageAlt": "KiCad 工作流：两版 DRC 都是零，还是查出了电源走线瓶颈：主题示意图，非原帖图片",
+      "imageKind": "diagram"
+    },
+    {
+      "id": "item-36931f631824912e",
+      "title": "先用 4D 捕捉锁住真人动作，再给生成视频做预演",
+      "summary": "作者把 4D 捕捉的人放进 Blender，用 virtucamera2 带入真实手持镜头运动，再辅助生成视频；特意保留摸脸、握腕和视线移动。",
+      "category": "视频制作",
+      "author": "@KakuDrop",
+      "publishedAt": "2026-12-06T23:44:21.000Z",
+      "source": "https://x.com/KakuDrop/status/2129723652858065277",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129723616237584384/img/auWhGughf8SLJGS9.jpg",
+      "imageAlt": "先用 4D 捕捉锁住真人动作，再给生成视频做预演",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-a1009bbaba2e6f29",
+      "title": "按仿真触屏，浏览器里的 3D 设备跟着 PLC 输出动",
+      "summary": "作者用 Claude Code 搭了 PLC 仿真演示。由于模拟器未提供对外接口，Python 读取画面上的数值，再把变化送到 Three.js 场景。",
+      "category": "硬件创客",
+      "author": "@drafter_san",
+      "publishedAt": "2026-12-07T09:00:02.000Z",
+      "source": "https://x.com/drafter_san/status/2129863493822128608",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129137374559195136/img/aydW55s9AOWSZsmF.jpg",
+      "imageAlt": "按仿真触屏，浏览器里的 3D 设备跟着 PLC 输出动",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-806556ee57fff2be",
+      "title": "Blender 程序化石板路：换随机种子就换铺法和破损",
+      "summary": "作者用一套着色器生成石块分布、轮廓形变和表面破损，并展示实时变化。",
+      "category": "游戏材质",
+      "author": "@_sayanmondal",
+      "publishedAt": "2026-12-06T12:56:13.000Z",
+      "source": "https://x.com/_sayanmondal/status/2129560543946240126",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129560495900487681/img/OVpfqMkwuv2GOLTq.jpg",
+      "imageAlt": "Blender 程序化石板路：换随机种子就换铺法和破损",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-29794dad6436fce8",
+      "title": "ComfyUI 面部姿态动画节点新增 3D 运动演示",
+      "summary": "作者展示了正在打磨的 ComfyUI 面部姿态动画节点，并提到新增 3D 运动。",
+      "category": "创作工具",
+      "author": "@ingi_erlingsson",
+      "publishedAt": "2026-12-06T23:46:35.000Z",
+      "source": "https://x.com/ingi_erlingsson/status/2129724213330358773",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129722638561841152/img/wbgQZKV1jlzO5Rts.jpg",
+      "imageAlt": "ComfyUI 面部姿态动画节点新增 3D 运动演示",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-a1f18bf0580b0ac0",
+      "title": "用 Oasis 3D 素材包搭一个 Three.js 游戏原型",
+      "summary": "作者展示使用 Oasis 3D 素材包做的游戏原型，并列出 Three.js、Blender、WebGPU 与 GPT 6.2 Astra。",
+      "category": "游戏开发",
+      "author": "@chetanankola",
+      "publishedAt": "2026-12-06T17:52:55.000Z",
+      "source": "https://x.com/chetanankola/status/2129635211759816825",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129635092855463937/img/n0KHV9lI28F9iafr.jpg",
+      "imageAlt": "用 Oasis 3D 素材包搭一个 Three.js 游戏原型",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-b0162f7ff86cec02",
+      "title": "用 Blender 搭虚拟放映厅，把已有视频投到银幕上",
+      "summary": "作者给出能交给 Claude Code 等工具的制作提示：把自己的成片转成图像序列，再用 Blender Python 布置银幕与反光地面。",
+      "category": "视频制作",
+      "author": "@aidoga_lab",
+      "publishedAt": "2026-12-07T02:34:58.000Z",
+      "source": "https://x.com/aidoga_lab/status/2129766587033129291",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129766055908388864/img/U3LJ0O-jQwO9bBod.jpg",
+      "imageAlt": "用 Blender 搭虚拟放映厅，把已有视频投到银幕上",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-e195269aba603382",
+      "title": "先用城市 3D 数据排镜头，再生成新宿航拍风格片段",
+      "summary": "作者先在 Blender 导入 PLATEAU 数据规划建筑布局和镜头路线，再生成起始画面，用尾帧续接两段视频。",
+      "category": "视频制作",
+      "author": "@ery_treasure",
+      "publishedAt": "2026-12-06T21:13:05.000Z",
+      "source": "https://x.com/ery_treasure/status/2129685583576596843",
+      "relatedLinks": [],
+      "image": "assets/news/item-e195269aba603382-diagram.svg",
+      "imageAlt": "先用城市 3D 数据排镜头，再生成新宿航拍风格片段：主题示意图，非原帖图片",
+      "imageKind": "diagram"
+    },
+    {
+      "id": "item-813eb9385d2b9a90",
+      "title": "游戏乌鸦不会折翅：起飞时直接切换两套模型",
+      "summary": "作者没有继续磨一套可折叠翅膀的模型，而是把收翅走路和张翅飞行分两套，并在起飞时快速切换。",
+      "category": "游戏开发",
+      "author": "@ziwenxu_",
+      "publishedAt": "2026-12-06T06:45:35.000Z",
+      "source": "https://x.com/ziwenxu_/status/2129474756504121666",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129474735096344576/img/PVWFGTwW6QDjhx-a.jpg",
+      "imageAlt": "游戏乌鸦不会折翅：起飞时直接切换两套模型",
+      "imageKind": "original"
+    },
+    {
+      "id": "item-e07de8d6546e3b65",
+      "title": "用 Blender 程序化复刻《绝区零》MV 旗帜特效",
+      "summary": "创作者展示了对《绝区零》Prophecy MV 旗帜效果的 Blender 复刻，并称效果完全由程序化方式搭建。",
+      "category": "游戏特效",
+      "author": "@harutan_isme",
+      "publishedAt": "2026-12-06T13:55:09.000Z",
+      "source": "https://x.com/harutan_isme/status/2129575374422237223",
+      "relatedLinks": [],
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2129575339961864192/img/f92WEW-Jb5OaiZkV.jpg",
+      "imageAlt": "用 Blender 程序化复刻《绝区零》MV 旗帜特效",
+      "imageKind": "original"
+    }
+  ]
+}
